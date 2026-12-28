@@ -16,4 +16,11 @@ I have read everything being published with this paper, and I approve its releas
 
 ## Screening
 
-**NOT RUN.** The full check described in `AGENTS.md` has not been done on this example.
+**INCOMPLETE.** Run on 2026-12-28 against commit `6f35372`, by a separate AI agent that did not write the paper. It covered the whole repo: files, commit authors, commit messages, old versions, and hidden metadata.
+
+- **Blocking:** nothing found.
+- **Confirmed by the human:** IP Freely is the author's chosen pen name.
+- **Still open:** three questions for the human, about unreleased projects, commit timestamps, and details that could identify someone when combined.
+- **Not checked:** the human's private criteria, as no list exists yet.
+
+Nothing was detected. That does not mean nothing is there.
