@@ -347,3 +347,9 @@ The parser is fast until winter, the citations exist, and the authors have publi
 All three minor findings were fixed. The Finding now says the 41% is on otherwise clean input, and the paper gives both clean results after ten changes and points to the rest. Reviewer 2's control for the minus sign is cited as the reviewer's own work. We did not rerun it, and its raw timings are not in `data/`.
 
 **Outcome:** accept (Reviewer 2), insignificant-enough (The Citation Inspector). No reviewer has seen these last wording changes. The human check, privacy screening and human sign-off are still to come.
+
+---
+
+# After publication
+
+At the author's request, the paper was given a more formal title and then rewritten without jokes. The measurements, tables of results and references are unchanged. A paragraph on speed testing was added to the discussion. The reviews above are of the earlier wording, and the new wording has not been reviewed.
