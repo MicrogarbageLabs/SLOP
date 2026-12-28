@@ -1,0 +1,112 @@
+{
+ "median_us": {
+  "python_compile scattered": 112.5,
+  "python_compile header": 100.6,
+  "python_compile silent": 99.2,
+  "python_compile bottom": 112.0,
+  "bash_source silent": 493.3,
+  "bash_eval silent": 123.3,
+  "bash_source header": 463.3,
+  "bash_eval scattered": 213.3,
+  "bash_eval bottom": 153.3,
+  "bash_source scattered": 536.7,
+  "bash_eval header": 120.0,
+  "bash_source bottom": 456.7,
+  "batch_61pass header": 431039.7,
+  "batch_1pass bottom_1000": 35121.6,
+  "batch_length loop_240": 312167.3,
+  "batch_1pass top_10": 36624.9,
+  "batch_1pass top_1000": 340196.8,
+  "batch_length loop_1": 299751.7,
+  "batch_61pass top_10": 414647.4,
+  "batch_length silent": 222547.0,
+  "batch_length loop_8000": 375454.0,
+  "batch_1pass silent": 34278.4,
+  "batch_61pass silent": 405948.3,
+  "batch_61pass top_1000": 990109.9,
+  "batch_61pass bottom_1000": 697399.5,
+  "batch_1pass header": 33510.3,
+  "batch_slope silent": 6194.5,
+  "batch_slope top_10": 6300.4,
+  "batch_slope top_1000": 10831.9,
+  "batch_slope bottom_1000": 11038.0,
+  "batch_slope header": 6625.5
+ },
+ "pct": {
+  "bash_eval: silent vs scattered": [
+   -43.8,
+   -46.9,
+   -40.6
+  ],
+  "bash_eval: header vs scattered": [
+   -42.5,
+   -45.1,
+   -39.9
+  ],
+  "bash_eval: bottom vs scattered": [
+   -28.0,
+   -31.1,
+   -24.8
+  ],
+  "bash_source: silent vs scattered": [
+   -13.8,
+   -17.8,
+   -9.7
+  ],
+  "bash_source: header vs scattered": [
+   -15.7,
+   -18.2,
+   -13.1
+  ],
+  "bash_source: bottom vs scattered": [
+   -15.8,
+   -18.2,
+   -13.3
+  ],
+  "python_compile: silent vs scattered": [
+   -12.8,
+   -14.3,
+   -11.1
+  ],
+  "python_compile: header vs scattered": [
+   -12.1,
+   -13.7,
+   -10.5
+  ],
+  "python_compile: bottom vs scattered": [
+   -0.2,
+   -2.6,
+   2.3
+  ],
+  "batch_length: loop_240 vs loop_1": [
+   4.5,
+   -0.1,
+   9.3
+  ],
+  "batch_length: loop_8000 vs loop_1": [
+   30.6,
+   23.6,
+   38.1
+  ],
+  "batch_slope: header vs silent": [
+   -2.3,
+   -12.0,
+   8.4
+  ],
+  "batch_slope: top_10 vs silent": [
+   -0.6,
+   -3.1,
+   2.0
+  ],
+  "batch_slope: top_1000 vs silent": [
+   88.5,
+   66.8,
+   113.1
+  ],
+  "batch_slope: bottom_1000 vs silent": [
+   84.9,
+   75.6,
+   94.8
+  ]
+ }
+}
