@@ -4,7 +4,7 @@ Every paper published in [SLOP](README.md), newest first.
 
 | Number | Title | Topic | Confidence | Fight record | Verdict | Commit |
 |---|---|---|---|---|---|---|
-| | *No findings yet. This is consistent with our mission.* | | | | | |
+| 2026-002 | [Al Dente: A Tangled Parser Outran Tuned Code Until the Temperature Dropped Below Zero](papers/2026-002-tangled-code/paper.md) | AI-written code | Measured | [Reviewed](papers/2026-002-tangled-code/reviews.md), three rounds. Two headlines lost. | Unwitnessed. Numbers and citations not human-checked. | [`e41d958`](https://github.com/MicrogarbageLabs/SLOP/tree/e41d958/papers/2026-002-tangled-code) |
 
 ## Rejected but funny
 
