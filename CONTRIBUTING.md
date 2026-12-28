@@ -183,7 +183,7 @@ Authors run it themselves, in a fresh agent session, using the instructions in [
 
 ### If something gets through
 
-Contact the editor privately. Do not open a public issue describing it. The material is removed from the repo and its history as soon as possible, but copies may already exist elsewhere. Exposed keys and passwords should be treated as compromised and replaced immediately.
+Contact the editor privately, using [GitHub's private reporting form](https://github.com/MicrogarbageLabs/SLOP/security/advisories/new). Do not open a public issue describing it. The material is removed from the repo and its history as soon as possible, but copies may already exist elsewhere. Exposed keys and passwords should be treated as compromised and replaced immediately.
 
 ### Stretch goal: the Nuke Order
 
