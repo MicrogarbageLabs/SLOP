@@ -1,0 +1,54 @@
+{
+  "reps": 3000,
+  "silent": {
+    "source_bytes": 90,
+    "compile_us_median": 18.105,
+    "extra_ns": 0.0,
+    "extra_ns_ci95": null
+  },
+  "comment_0": {
+    "source_bytes": 100,
+    "compile_us_median": 18.15,
+    "extra_ns": 45.0,
+    "extra_ns_ci95": [
+      25.0,
+      65.0
+    ]
+  },
+  "comment_58": {
+    "source_bytes": 158,
+    "compile_us_median": 18.37,
+    "extra_ns": 265.0,
+    "extra_ns_ci95": [
+      250.0,
+      285.0
+    ]
+  },
+  "comment_250": {
+    "source_bytes": 350,
+    "compile_us_median": 19.06,
+    "extra_ns": 955.0,
+    "extra_ns_ci95": [
+      935.0,
+      970.0
+    ]
+  },
+  "comment_1000": {
+    "source_bytes": 1100,
+    "compile_us_median": 21.865,
+    "extra_ns": 3760.0,
+    "extra_ns_ci95": [
+      3740.0,
+      3780.0
+    ]
+  },
+  "blank_line": {
+    "source_bytes": 91,
+    "compile_us_median": 18.12,
+    "extra_ns": 15.0,
+    "extra_ns_ci95": [
+      -5.0,
+      30.0
+    ]
+  }
+}

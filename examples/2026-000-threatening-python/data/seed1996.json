@@ -1,0 +1,88 @@
+{
+  "python": "3.7.8",
+  "impl": "CPython",
+  "os": "Windows",
+  "reps": 1000,
+  "loops": 20000,
+  "seed": 1996,
+  "conditions": {
+    "silent": {
+      "source_bytes": 90,
+      "bytecode_same_as_silent": true,
+      "line_table_same_as_silent": true,
+      "run_us_median": 1635.0,
+      "run_us_iqr": [
+        1617.3,
+        1663.9
+      ],
+      "compile_us_median": 19.755,
+      "run_diff_pct_ci95": null,
+      "run_diff_pct": 0.0,
+      "compile_diff_pct": 0.0,
+      "compile_diff_pct_ci95": null
+    },
+    "polite": {
+      "source_bytes": 159,
+      "bytecode_same_as_silent": true,
+      "line_table_same_as_silent": false,
+      "run_us_median": 1635.55,
+      "run_us_iqr": [
+        1617.9,
+        1663.9
+      ],
+      "compile_us_median": 20.025,
+      "run_diff_pct_ci95": [
+        -0.171,
+        0.3
+      ],
+      "run_diff_pct": 0.034,
+      "compile_diff_pct": 1.367,
+      "compile_diff_pct_ci95": [
+        0.0,
+        2.291
+      ]
+    },
+    "threat": {
+      "source_bytes": 159,
+      "bytecode_same_as_silent": true,
+      "line_table_same_as_silent": false,
+      "run_us_median": 1637.2,
+      "run_us_iqr": [
+        1619.0,
+        1667.8
+      ],
+      "compile_us_median": 20.04,
+      "run_diff_pct_ci95": [
+        -0.07,
+        0.373
+      ],
+      "run_diff_pct": 0.135,
+      "compile_diff_pct": 1.443,
+      "compile_diff_pct_ci95": [
+        0.215,
+        2.303
+      ]
+    },
+    "neutral": {
+      "source_bytes": 159,
+      "bytecode_same_as_silent": true,
+      "line_table_same_as_silent": false,
+      "run_us_median": 1636.65,
+      "run_us_iqr": [
+        1618.9,
+        1663.0
+      ],
+      "compile_us_median": 20.075,
+      "run_diff_pct_ci95": [
+        -0.095,
+        0.315
+      ],
+      "run_diff_pct": 0.101,
+      "compile_diff_pct": 1.62,
+      "compile_diff_pct_ci95": [
+        0.38,
+        2.544
+      ]
+    }
+  }
+}
