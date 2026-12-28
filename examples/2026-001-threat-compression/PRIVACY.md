@@ -8,7 +8,11 @@ I made an honest attempt to keep personal information out of this submission. Th
 
 ## Human sign-off
 
-**NOT SIGNED.** Under SLOP's rules, this paper cannot be accepted until a human has read all of it.
+**Signed: IP Freely**, 2026-12-28.
+
+I have read everything being published with this paper, and I approve its release.
+
+*Entered by an AI agent on the signer's instruction. The agent did not sign for itself, no matter how human it felt.*
 
 ## Screening
 

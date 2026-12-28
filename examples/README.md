@@ -19,5 +19,5 @@ The second asks whether threats can at least be compressed. They can, within lim
 
 ## Not included
 
-- Human sign-off, privacy screening, and an AI detector verdict. See the privacy records for [2026-000](2026-000-threatening-python/PRIVACY.md) and [2026-001](2026-001-threat-compression/PRIVACY.md).
+- Privacy screening and an AI detector verdict. A human has signed both privacy records for [2026-000](2026-000-threatening-python/PRIVACY.md) and [2026-001](2026-001-threat-compression/PRIVACY.md).
 - Significance.
