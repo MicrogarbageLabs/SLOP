@@ -1,0 +1,340 @@
+[
+ {
+  "program": "pilot",
+  "kind": "clean",
+  "share": 0,
+  "tuned_ms": 1.79,
+  "tangled_ms": 1.67,
+  "change": [
+   "-10.2%",
+   "-16.8%",
+   "-3.2%"
+  ],
+  "summary": "lines=200000 ok=200000 bad=0 crc=0 range=0 stale=0 resets=0"
+ },
+ {
+  "program": "pilot",
+  "kind": "late",
+  "share": 0.1,
+  "tuned_ms": 1.92,
+  "tangled_ms": 1.66,
+  "change": [
+   "-14.2%",
+   "-17.1%",
+   "-11.1%"
+  ],
+  "summary": "lines=200000 ok=179807 bad=0 crc=0 range=0 stale=20193 resets=0"
+ },
+ {
+  "program": "pilot",
+  "kind": "late",
+  "share": 0.3,
+  "tuned_ms": 2.13,
+  "tangled_ms": 1.66,
+  "change": [
+   "-19.2%",
+   "-23.2%",
+   "-14.9%"
+  ],
+  "summary": "lines=200000 ok=139723 bad=0 crc=0 range=0 stale=60277 resets=0"
+ },
+ {
+  "program": "pilot",
+  "kind": "malformed",
+  "share": 0.1,
+  "tuned_ms": 1.85,
+  "tangled_ms": 1.84,
+  "change": [
+   "-0.9%",
+   "-2.6%",
+   "+0.8%"
+  ],
+  "summary": "lines=200000 ok=179822 bad=20178 crc=0 range=0 stale=0 resets=0"
+ },
+ {
+  "program": "pilot",
+  "kind": "malformed",
+  "share": 0.3,
+  "tuned_ms": 2.01,
+  "tangled_ms": 2.18,
+  "change": [
+   "+10.3%",
+   "+5.2%",
+   "+15.6%"
+  ],
+  "summary": "lines=200000 ok=139798 bad=60202 crc=0 range=0 stale=0 resets=0"
+ },
+ {
+  "program": "pilot",
+  "kind": "checksum",
+  "share": 0.1,
+  "tuned_ms": 1.97,
+  "tangled_ms": 2.61,
+  "change": [
+   "+32.1%",
+   "+30.4%",
+   "+33.9%"
+  ],
+  "summary": "lines=200000 ok=179792 bad=0 crc=20208 range=0 stale=0 resets=0"
+ },
+ {
+  "program": "pilot",
+  "kind": "checksum",
+  "share": 0.3,
+  "tuned_ms": 2.3,
+  "tangled_ms": 4.43,
+  "change": [
+   "+91.4%",
+   "+79.7%",
+   "+103.9%"
+  ],
+  "summary": "lines=200000 ok=139703 bad=0 crc=60297 range=0 stale=0 resets=0"
+ },
+ {
+  "program": "pilot",
+  "kind": "range",
+  "share": 0.1,
+  "tuned_ms": 1.93,
+  "tangled_ms": 1.67,
+  "change": [
+   "-12.7%",
+   "-14.2%",
+   "-11.1%"
+  ],
+  "summary": "lines=200000 ok=179775 bad=0 crc=0 range=20225 stale=0 resets=0"
+ },
+ {
+  "program": "pilot",
+  "kind": "range",
+  "share": 0.3,
+  "tuned_ms": 2.18,
+  "tangled_ms": 1.66,
+  "change": [
+   "-21.0%",
+   "-23.5%",
+   "-18.4%"
+  ],
+  "summary": "lines=200000 ok=139640 bad=0 crc=0 range=60360 stale=0 resets=0"
+ },
+ {
+  "program": "pilot",
+  "kind": "negative",
+  "share": 0.1,
+  "tuned_ms": 1.76,
+  "tangled_ms": 2.48,
+  "change": [
+   "+40.8%",
+   "+39.8%",
+   "+41.7%"
+  ],
+  "summary": "lines=200000 ok=200000 bad=0 crc=0 range=0 stale=0 resets=0"
+ },
+ {
+  "program": "pilot",
+  "kind": "negative",
+  "share": 0.3,
+  "tuned_ms": 1.77,
+  "tangled_ms": 4.13,
+  "change": [
+   "+127.7%",
+   "+113.5%",
+   "+142.9%"
+  ],
+  "summary": "lines=200000 ok=200000 bad=0 crc=0 range=0 stale=0 resets=0"
+ },
+ {
+  "program": "pilot",
+  "kind": "reset",
+  "share": 0.1,
+  "tuned_ms": 2.24,
+  "tangled_ms": 4.14,
+  "change": [
+   "+85.3%",
+   "+82.2%",
+   "+88.5%"
+  ],
+  "summary": "lines=200000 ok=200000 bad=0 crc=0 range=0 stale=0 resets=20194"
+ },
+ {
+  "program": "pilot",
+  "kind": "reset",
+  "share": 0.3,
+  "tuned_ms": 2.8,
+  "tangled_ms": 7.21,
+  "change": [
+   "+161.7%",
+   "+155.3%",
+   "+168.2%"
+  ],
+  "summary": "lines=200000 ok=200000 bad=0 crc=0 range=0 stale=0 resets=60285"
+ },
+ {
+  "program": "change10",
+  "kind": "clean",
+  "share": 0,
+  "tuned_ms": 2.96,
+  "tangled_ms": 2.6,
+  "change": [
+   "-15.9%",
+   "-22.5%",
+   "-8.6%"
+  ],
+  "summary": "lines=200000 ok=200000 bad=0 crc=0 range=0 stale=0 dup=0 resets=0 muted=0"
+ },
+ {
+  "program": "change10",
+  "kind": "late",
+  "share": 0.1,
+  "tuned_ms": 3.04,
+  "tangled_ms": 2.6,
+  "change": [
+   "-10.8%",
+   "-15.9%",
+   "-5.3%"
+  ],
+  "summary": "lines=200000 ok=179877 bad=0 crc=0 range=0 stale=20123 dup=0 resets=0 muted=0"
+ },
+ {
+  "program": "change10",
+  "kind": "late",
+  "share": 0.3,
+  "tuned_ms": 3.14,
+  "tangled_ms": 2.6,
+  "change": [
+   "-16.2%",
+   "-17.9%",
+   "-14.4%"
+  ],
+  "summary": "lines=200000 ok=140001 bad=0 crc=0 range=0 stale=59999 dup=0 resets=0 muted=0"
+ },
+ {
+  "program": "change10",
+  "kind": "malformed",
+  "share": 0.1,
+  "tuned_ms": 3.0,
+  "tangled_ms": 2.81,
+  "change": [
+   "-6.2%",
+   "-7.8%",
+   "-4.5%"
+  ],
+  "summary": "lines=200000 ok=179822 bad=20178 crc=0 range=0 stale=0 dup=0 resets=0 muted=0"
+ },
+ {
+  "program": "change10",
+  "kind": "malformed",
+  "share": 0.3,
+  "tuned_ms": 2.98,
+  "tangled_ms": 3.0,
+  "change": [
+   "+3.4%",
+   "-1.5%",
+   "+8.6%"
+  ],
+  "summary": "lines=200000 ok=139798 bad=60202 crc=0 range=0 stale=0 dup=0 resets=0 muted=0"
+ },
+ {
+  "program": "change10",
+  "kind": "checksum",
+  "share": 0.1,
+  "tuned_ms": 3.11,
+  "tangled_ms": 3.53,
+  "change": [
+   "+11.2%",
+   "+7.1%",
+   "+15.6%"
+  ],
+  "summary": "lines=200000 ok=179792 bad=0 crc=20208 range=0 stale=0 dup=0 resets=0 muted=0"
+ },
+ {
+  "program": "change10",
+  "kind": "checksum",
+  "share": 0.3,
+  "tuned_ms": 3.28,
+  "tangled_ms": 5.24,
+  "change": [
+   "+60.0%",
+   "+58.8%",
+   "+61.3%"
+  ],
+  "summary": "lines=200000 ok=139703 bad=0 crc=60297 range=0 stale=0 dup=0 resets=0 muted=0"
+ },
+ {
+  "program": "change10",
+  "kind": "range",
+  "share": 0.1,
+  "tuned_ms": 3.06,
+  "tangled_ms": 2.61,
+  "change": [
+   "-15.8%",
+   "-17.0%",
+   "-14.5%"
+  ],
+  "summary": "lines=200000 ok=179775 bad=0 crc=0 range=20225 stale=0 dup=0 resets=0 muted=0"
+ },
+ {
+  "program": "change10",
+  "kind": "range",
+  "share": 0.3,
+  "tuned_ms": 3.14,
+  "tangled_ms": 2.55,
+  "change": [
+   "-22.2%",
+   "-26.6%",
+   "-17.5%"
+  ],
+  "summary": "lines=200000 ok=139640 bad=0 crc=0 range=60360 stale=0 dup=0 resets=0 muted=0"
+ },
+ {
+  "program": "change10",
+  "kind": "negative",
+  "share": 0.1,
+  "tuned_ms": 2.69,
+  "tangled_ms": 3.4,
+  "change": [
+   "+25.0%",
+   "+21.9%",
+   "+28.1%"
+  ],
+  "summary": "lines=200000 ok=200000 bad=0 crc=0 range=0 stale=0 dup=0 resets=0 muted=0"
+ },
+ {
+  "program": "change10",
+  "kind": "negative",
+  "share": 0.3,
+  "tuned_ms": 2.64,
+  "tangled_ms": 4.91,
+  "change": [
+   "+90.8%",
+   "+81.6%",
+   "+100.5%"
+  ],
+  "summary": "lines=200000 ok=200000 bad=0 crc=0 range=0 stale=0 dup=0 resets=0 muted=0"
+ },
+ {
+  "program": "change10",
+  "kind": "reset",
+  "share": 0.1,
+  "tuned_ms": 3.46,
+  "tangled_ms": 5.32,
+  "change": [
+   "+56.5%",
+   "+50.9%",
+   "+62.3%"
+  ],
+  "summary": "lines=200000 ok=200000 bad=0 crc=0 range=0 stale=0 dup=0 resets=20128 muted=0"
+ },
+ {
+  "program": "change10",
+  "kind": "reset",
+  "share": 0.3,
+  "tuned_ms": 3.95,
+  "tangled_ms": 8.54,
+  "change": [
+   "+115.6%",
+   "+113.9%",
+   "+117.4%"
+  ],
+  "summary": "lines=200000 ok=200000 bad=0 crc=0 range=0 stale=0 dup=0 resets=60055 muted=0"
+ }
+]

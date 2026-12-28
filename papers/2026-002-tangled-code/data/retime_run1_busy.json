@@ -1,0 +1,65 @@
+{
+ "rounds": 10,
+ "reps": 30,
+ "outputs_identical": true,
+ "versions": {
+  "pilot organized": {
+   "median_of_round_medians": 83.32,
+   "best": 55.08
+  },
+  "pilot tuned": {
+   "median_of_round_medians": 21.5,
+   "best": 13.02
+  },
+  "pilot tangled": {
+   "median_of_round_medians": 15.48,
+   "best": 9.26
+  },
+  "change10 tuned": {
+   "median_of_round_medians": 25.27,
+   "best": 16.68
+  },
+  "change10 tangled": {
+   "median_of_round_medians": 23.07,
+   "best": 15.3
+  }
+ },
+ "change": {
+  "pilot tuned vs pilot organized": {
+   "medians": [
+    "-74.2%",
+    "-77.3%",
+    "-70.5%"
+   ],
+   "bests": [
+    "-76.2%",
+    "-78.8%",
+    "-73.2%"
+   ]
+  },
+  "pilot tangled vs pilot tuned": {
+   "medians": [
+    "-26.3%",
+    "-36.4%",
+    "-14.6%"
+   ],
+   "bests": [
+    "-23.8%",
+    "-32.4%",
+    "-14.2%"
+   ]
+  },
+  "change10 tangled vs change10 tuned": {
+   "medians": [
+    "-3.6%",
+    "-21.3%",
+    "+18.2%"
+   ],
+   "bests": [
+    "-9.8%",
+    "-20.9%",
+    "+2.9%"
+   ]
+  }
+ }
+}

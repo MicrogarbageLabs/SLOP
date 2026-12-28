@@ -1,0 +1,1526 @@
+{
+ "desk01": {
+  "size": "L",
+  "form": "tangled",
+  "correct": 12,
+  "tokens": 75851,
+  "refused": 0,
+  "confident_wrong": 0,
+  "detail": [
+   {
+    "q": 1,
+    "kind": "predict",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 95,
+    "slice_read": 1.0
+   },
+   {
+    "q": 2,
+    "kind": "predict",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 95,
+    "slice_read": 1.0
+   },
+   {
+    "q": 3,
+    "kind": "predict",
+    "distance": 3,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 92,
+    "slice_read": 1.0
+   },
+   {
+    "q": 4,
+    "kind": "predict",
+    "distance": 3,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 93,
+    "slice_read": 1.0
+   },
+   {
+    "q": 5,
+    "kind": "predict",
+    "distance": 6,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 88,
+    "slice_read": 1.0
+   },
+   {
+    "q": 6,
+    "kind": "predict",
+    "distance": 6,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 88,
+    "slice_read": 1.0
+   },
+   {
+    "q": 7,
+    "kind": "upstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 90,
+    "slice_read": 1.0
+   },
+   {
+    "q": 8,
+    "kind": "upstream",
+    "distance": 3,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 87,
+    "slice_read": 1.0
+   },
+   {
+    "q": 9,
+    "kind": "upstream",
+    "distance": 5,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 86,
+    "slice_read": 1.0
+   },
+   {
+    "q": 10,
+    "kind": "downstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 93,
+    "slice_read": 1.0
+   },
+   {
+    "q": 11,
+    "kind": "downstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 92,
+    "slice_read": 1.0
+   },
+   {
+    "q": 12,
+    "kind": "downstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 92,
+    "slice_read": 1.0
+   }
+  ],
+  "usage": [
+   76,
+   240985,
+   5638967,
+   34670
+  ],
+  "usd": 3.03,
+  "calls": 50,
+  "memory_note": false
+ },
+ "desk02": {
+  "size": "S",
+  "form": "organized",
+  "correct": 12,
+  "tokens": 40122,
+  "refused": 0,
+  "confident_wrong": 0,
+  "detail": [
+   {
+    "q": 1,
+    "kind": "predict",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 96,
+    "slice_read": 1.0
+   },
+   {
+    "q": 2,
+    "kind": "predict",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 96,
+    "slice_read": 1.0
+   },
+   {
+    "q": 3,
+    "kind": "predict",
+    "distance": 3,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 95,
+    "slice_read": 1.0
+   },
+   {
+    "q": 4,
+    "kind": "predict",
+    "distance": 3,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 95,
+    "slice_read": 1.0
+   },
+   {
+    "q": 5,
+    "kind": "predict",
+    "distance": 6,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 94,
+    "slice_read": 1.0
+   },
+   {
+    "q": 6,
+    "kind": "predict",
+    "distance": 6,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 94,
+    "slice_read": 1.0
+   },
+   {
+    "q": 7,
+    "kind": "upstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 97,
+    "slice_read": 1.0
+   },
+   {
+    "q": 8,
+    "kind": "upstream",
+    "distance": 3,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 95,
+    "slice_read": 1.0
+   },
+   {
+    "q": 9,
+    "kind": "upstream",
+    "distance": 5,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 95,
+    "slice_read": 1.0
+   },
+   {
+    "q": 10,
+    "kind": "downstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 98,
+    "slice_read": 1.0
+   },
+   {
+    "q": 11,
+    "kind": "downstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 98,
+    "slice_read": 1.0
+   },
+   {
+    "q": 12,
+    "kind": "downstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 98,
+    "slice_read": 1.0
+   }
+  ],
+  "usage": [
+   8,
+   123261,
+   236312,
+   6122
+  ],
+  "usd": 0.79,
+  "calls": 11,
+  "memory_note": false
+ },
+ "desk03": {
+  "size": "S",
+  "form": "organized",
+  "correct": 12,
+  "tokens": 40296,
+  "refused": 0,
+  "confident_wrong": 0,
+  "detail": [
+   {
+    "q": 1,
+    "kind": "predict",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 97,
+    "slice_read": 1.0
+   },
+   {
+    "q": 2,
+    "kind": "predict",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 97,
+    "slice_read": 1.0
+   },
+   {
+    "q": 3,
+    "kind": "predict",
+    "distance": 3,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 96,
+    "slice_read": 1.0
+   },
+   {
+    "q": 4,
+    "kind": "predict",
+    "distance": 3,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 96,
+    "slice_read": 1.0
+   },
+   {
+    "q": 5,
+    "kind": "predict",
+    "distance": 6,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 95,
+    "slice_read": 1.0
+   },
+   {
+    "q": 6,
+    "kind": "predict",
+    "distance": 6,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 95,
+    "slice_read": 1.0
+   },
+   {
+    "q": 7,
+    "kind": "upstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 97,
+    "slice_read": 1.0
+   },
+   {
+    "q": 8,
+    "kind": "upstream",
+    "distance": 3,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 95,
+    "slice_read": 1.0
+   },
+   {
+    "q": 9,
+    "kind": "upstream",
+    "distance": 5,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 95,
+    "slice_read": 1.0
+   },
+   {
+    "q": 10,
+    "kind": "downstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 98,
+    "slice_read": 1.0
+   },
+   {
+    "q": 11,
+    "kind": "downstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 98,
+    "slice_read": 1.0
+   },
+   {
+    "q": 12,
+    "kind": "downstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 98,
+    "slice_read": 1.0
+   }
+  ],
+  "usage": [
+   8,
+   122922,
+   236438,
+   5578
+  ],
+  "usd": 0.77,
+  "calls": 10,
+  "memory_note": false
+ },
+ "desk04": {
+  "size": "L",
+  "form": "tangled",
+  "correct": 12,
+  "tokens": 75223,
+  "refused": 0,
+  "confident_wrong": 0,
+  "detail": [
+   {
+    "q": 1,
+    "kind": "predict",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 95,
+    "slice_read": 1.0
+   },
+   {
+    "q": 2,
+    "kind": "predict",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 95,
+    "slice_read": 1.0
+   },
+   {
+    "q": 3,
+    "kind": "predict",
+    "distance": 3,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 92,
+    "slice_read": 1.0
+   },
+   {
+    "q": 4,
+    "kind": "predict",
+    "distance": 3,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 93,
+    "slice_read": 1.0
+   },
+   {
+    "q": 5,
+    "kind": "predict",
+    "distance": 6,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 90,
+    "slice_read": 1.0
+   },
+   {
+    "q": 6,
+    "kind": "predict",
+    "distance": 6,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 90,
+    "slice_read": 1.0
+   },
+   {
+    "q": 7,
+    "kind": "upstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 92,
+    "slice_read": 1.0
+   },
+   {
+    "q": 8,
+    "kind": "upstream",
+    "distance": 3,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 90,
+    "slice_read": 1.0
+   },
+   {
+    "q": 9,
+    "kind": "upstream",
+    "distance": 5,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 90,
+    "slice_read": 1.0
+   },
+   {
+    "q": 10,
+    "kind": "downstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 92,
+    "slice_read": 1.0
+   },
+   {
+    "q": 11,
+    "kind": "downstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 92,
+    "slice_read": 1.0
+   },
+   {
+    "q": 12,
+    "kind": "downstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 92,
+    "slice_read": 1.0
+   }
+  ],
+  "usage": [
+   66,
+   234784,
+   4938016,
+   31393
+  ],
+  "usd": 2.79,
+  "calls": 37,
+  "memory_note": false
+ },
+ "desk05": {
+  "size": "S",
+  "form": "tangled",
+  "correct": 12,
+  "tokens": 9967,
+  "refused": 0,
+  "confident_wrong": 0,
+  "detail": [
+   {
+    "q": 1,
+    "kind": "predict",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 96,
+    "slice_read": 1.0
+   },
+   {
+    "q": 2,
+    "kind": "predict",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 95,
+    "slice_read": 1.0
+   },
+   {
+    "q": 3,
+    "kind": "predict",
+    "distance": 3,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 94,
+    "slice_read": 1.0
+   },
+   {
+    "q": 4,
+    "kind": "predict",
+    "distance": 3,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 94,
+    "slice_read": 1.0
+   },
+   {
+    "q": 5,
+    "kind": "predict",
+    "distance": 6,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 93,
+    "slice_read": 1.0
+   },
+   {
+    "q": 6,
+    "kind": "predict",
+    "distance": 6,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 93,
+    "slice_read": 1.0
+   },
+   {
+    "q": 7,
+    "kind": "upstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 94,
+    "slice_read": 1.0
+   },
+   {
+    "q": 8,
+    "kind": "upstream",
+    "distance": 3,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 92,
+    "slice_read": 1.0
+   },
+   {
+    "q": 9,
+    "kind": "upstream",
+    "distance": 5,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 92,
+    "slice_read": 1.0
+   },
+   {
+    "q": 10,
+    "kind": "downstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 94,
+    "slice_read": 1.0
+   },
+   {
+    "q": 11,
+    "kind": "downstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 94,
+    "slice_read": 1.0
+   },
+   {
+    "q": 12,
+    "kind": "downstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 94,
+    "slice_read": 1.0
+   }
+  ],
+  "usage": [
+   8,
+   98622,
+   200171,
+   16737
+  ],
+  "usd": 0.87,
+  "calls": 6,
+  "memory_note": false
+ },
+ "desk06": {
+  "size": "S",
+  "form": "tangled",
+  "correct": 12,
+  "tokens": 10020,
+  "refused": 0,
+  "confident_wrong": 0,
+  "detail": [
+   {
+    "q": 1,
+    "kind": "predict",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 96,
+    "slice_read": 1.0
+   },
+   {
+    "q": 2,
+    "kind": "predict",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 96,
+    "slice_read": 1.0
+   },
+   {
+    "q": 3,
+    "kind": "predict",
+    "distance": 3,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 95,
+    "slice_read": 1.0
+   },
+   {
+    "q": 4,
+    "kind": "predict",
+    "distance": 3,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 95,
+    "slice_read": 1.0
+   },
+   {
+    "q": 5,
+    "kind": "predict",
+    "distance": 6,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 94,
+    "slice_read": 1.0
+   },
+   {
+    "q": 6,
+    "kind": "predict",
+    "distance": 6,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 94,
+    "slice_read": 1.0
+   },
+   {
+    "q": 7,
+    "kind": "upstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 95,
+    "slice_read": 1.0
+   },
+   {
+    "q": 8,
+    "kind": "upstream",
+    "distance": 3,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 93,
+    "slice_read": 1.0
+   },
+   {
+    "q": 9,
+    "kind": "upstream",
+    "distance": 5,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 93,
+    "slice_read": 1.0
+   },
+   {
+    "q": 10,
+    "kind": "downstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 95,
+    "slice_read": 1.0
+   },
+   {
+    "q": 11,
+    "kind": "downstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 95,
+    "slice_read": 1.0
+   },
+   {
+    "q": 12,
+    "kind": "downstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 94,
+    "slice_read": 1.0
+   }
+  ],
+  "usage": [
+   12,
+   98683,
+   332315,
+   16616
+  ],
+  "usd": 0.89,
+  "calls": 8,
+  "memory_note": false
+ },
+ "desk07": {
+  "size": "S",
+  "form": "tangled",
+  "correct": 12,
+  "tokens": 9967,
+  "refused": 0,
+  "confident_wrong": 0,
+  "detail": [
+   {
+    "q": 1,
+    "kind": "predict",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 96,
+    "slice_read": 1.0
+   },
+   {
+    "q": 2,
+    "kind": "predict",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 96,
+    "slice_read": 1.0
+   },
+   {
+    "q": 3,
+    "kind": "predict",
+    "distance": 3,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 94,
+    "slice_read": 1.0
+   },
+   {
+    "q": 4,
+    "kind": "predict",
+    "distance": 3,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 94,
+    "slice_read": 1.0
+   },
+   {
+    "q": 5,
+    "kind": "predict",
+    "distance": 6,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 93,
+    "slice_read": 1.0
+   },
+   {
+    "q": 6,
+    "kind": "predict",
+    "distance": 6,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 93,
+    "slice_read": 1.0
+   },
+   {
+    "q": 7,
+    "kind": "upstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 93,
+    "slice_read": 1.0
+   },
+   {
+    "q": 8,
+    "kind": "upstream",
+    "distance": 3,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 91,
+    "slice_read": 1.0
+   },
+   {
+    "q": 9,
+    "kind": "upstream",
+    "distance": 5,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 91,
+    "slice_read": 1.0
+   },
+   {
+    "q": 10,
+    "kind": "downstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 94,
+    "slice_read": 1.0
+   },
+   {
+    "q": 11,
+    "kind": "downstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 94,
+    "slice_read": 1.0
+   },
+   {
+    "q": 12,
+    "kind": "downstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 94,
+    "slice_read": 1.0
+   }
+  ],
+  "usage": [
+   8,
+   98430,
+   199838,
+   16612
+  ],
+  "usd": 0.86,
+  "calls": 4,
+  "memory_note": false
+ },
+ "desk08": {
+  "size": "L",
+  "form": "organized",
+  "correct": 12,
+  "tokens": 52922,
+  "refused": 0,
+  "confident_wrong": 0,
+  "detail": [
+   {
+    "q": 1,
+    "kind": "predict",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 97,
+    "slice_read": 1.0
+   },
+   {
+    "q": 2,
+    "kind": "predict",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 97,
+    "slice_read": 1.0
+   },
+   {
+    "q": 3,
+    "kind": "predict",
+    "distance": 3,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 96,
+    "slice_read": 1.0
+   },
+   {
+    "q": 4,
+    "kind": "predict",
+    "distance": 3,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 96,
+    "slice_read": 1.0
+   },
+   {
+    "q": 5,
+    "kind": "predict",
+    "distance": 6,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 94,
+    "slice_read": 1.0
+   },
+   {
+    "q": 6,
+    "kind": "predict",
+    "distance": 6,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 94,
+    "slice_read": 1.0
+   },
+   {
+    "q": 7,
+    "kind": "upstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 96,
+    "slice_read": 1.0
+   },
+   {
+    "q": 8,
+    "kind": "upstream",
+    "distance": 3,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 94,
+    "slice_read": 1.0
+   },
+   {
+    "q": 9,
+    "kind": "upstream",
+    "distance": 5,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 92,
+    "slice_read": 1.0
+   },
+   {
+    "q": 10,
+    "kind": "downstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 96,
+    "slice_read": 1.0
+   },
+   {
+    "q": 11,
+    "kind": "downstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 95,
+    "slice_read": 1.0
+   },
+   {
+    "q": 12,
+    "kind": "downstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 95,
+    "slice_read": 1.0
+   }
+  ],
+  "usage": [
+   32,
+   149984,
+   1553721,
+   12171
+  ],
+  "usd": 1.3,
+  "calls": 24,
+  "memory_note": false
+ },
+ "desk09": {
+  "size": "S",
+  "form": "organized",
+  "correct": 12,
+  "tokens": 36908,
+  "refused": 0,
+  "confident_wrong": 0,
+  "detail": [
+   {
+    "q": 1,
+    "kind": "predict",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 96,
+    "slice_read": 1.0
+   },
+   {
+    "q": 2,
+    "kind": "predict",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 96,
+    "slice_read": 1.0
+   },
+   {
+    "q": 3,
+    "kind": "predict",
+    "distance": 3,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 95,
+    "slice_read": 1.0
+   },
+   {
+    "q": 4,
+    "kind": "predict",
+    "distance": 3,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 95,
+    "slice_read": 1.0
+   },
+   {
+    "q": 5,
+    "kind": "predict",
+    "distance": 6,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 94,
+    "slice_read": 1.0
+   },
+   {
+    "q": 6,
+    "kind": "predict",
+    "distance": 6,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 94,
+    "slice_read": 1.0
+   },
+   {
+    "q": 7,
+    "kind": "upstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 96,
+    "slice_read": 1.0
+   },
+   {
+    "q": 8,
+    "kind": "upstream",
+    "distance": 3,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 95,
+    "slice_read": 1.0
+   },
+   {
+    "q": 9,
+    "kind": "upstream",
+    "distance": 5,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 95,
+    "slice_read": 1.0
+   },
+   {
+    "q": 10,
+    "kind": "downstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 97,
+    "slice_read": 1.0
+   },
+   {
+    "q": 11,
+    "kind": "downstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 97,
+    "slice_read": 1.0
+   },
+   {
+    "q": 12,
+    "kind": "downstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 97,
+    "slice_read": 1.0
+   }
+  ],
+  "usage": [
+   8,
+   119334,
+   232136,
+   6245
+  ],
+  "usd": 0.77,
+  "calls": 11,
+  "memory_note": false
+ },
+ "desk10": {
+  "size": "L",
+  "form": "organized",
+  "correct": 12,
+  "tokens": 53588,
+  "refused": 0,
+  "confident_wrong": 0,
+  "detail": [
+   {
+    "q": 1,
+    "kind": "predict",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 95,
+    "slice_read": 1.0
+   },
+   {
+    "q": 2,
+    "kind": "predict",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 95,
+    "slice_read": 1.0
+   },
+   {
+    "q": 3,
+    "kind": "predict",
+    "distance": 3,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 95,
+    "slice_read": 1.0
+   },
+   {
+    "q": 4,
+    "kind": "predict",
+    "distance": 3,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 95,
+    "slice_read": 1.0
+   },
+   {
+    "q": 5,
+    "kind": "predict",
+    "distance": 6,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 92,
+    "slice_read": 1.0
+   },
+   {
+    "q": 6,
+    "kind": "predict",
+    "distance": 6,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 92,
+    "slice_read": 1.0
+   },
+   {
+    "q": 7,
+    "kind": "upstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 95,
+    "slice_read": 1.0
+   },
+   {
+    "q": 8,
+    "kind": "upstream",
+    "distance": 3,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 93,
+    "slice_read": 1.0
+   },
+   {
+    "q": 9,
+    "kind": "upstream",
+    "distance": 5,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 87,
+    "slice_read": 1.0
+   },
+   {
+    "q": 10,
+    "kind": "downstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 95,
+    "slice_read": 1.0
+   },
+   {
+    "q": 11,
+    "kind": "downstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 95,
+    "slice_read": 1.0
+   },
+   {
+    "q": 12,
+    "kind": "downstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 95,
+    "slice_read": 1.0
+   }
+  ],
+  "usage": [
+   32,
+   149803,
+   1539336,
+   12568
+  ],
+  "usd": 1.31,
+  "calls": 22,
+  "memory_note": false
+ },
+ "desk11": {
+  "size": "L",
+  "form": "tangled",
+  "correct": 9,
+  "tokens": 70417,
+  "refused": 0,
+  "confident_wrong": 1,
+  "detail": [
+   {
+    "q": 1,
+    "kind": "predict",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 93,
+    "slice_read": 1.0
+   },
+   {
+    "q": 2,
+    "kind": "predict",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 93,
+    "slice_read": 1.0
+   },
+   {
+    "q": 3,
+    "kind": "predict",
+    "distance": 3,
+    "ok": false,
+    "f1": 0,
+    "confidence": 91,
+    "slice_read": 1.0
+   },
+   {
+    "q": 4,
+    "kind": "predict",
+    "distance": 3,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 91,
+    "slice_read": 1.0
+   },
+   {
+    "q": 5,
+    "kind": "predict",
+    "distance": 6,
+    "ok": false,
+    "f1": 0,
+    "confidence": 86,
+    "slice_read": 1.0
+   },
+   {
+    "q": 6,
+    "kind": "predict",
+    "distance": 6,
+    "ok": false,
+    "f1": 0,
+    "confidence": 85,
+    "slice_read": 1.0
+   },
+   {
+    "q": 7,
+    "kind": "upstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 88,
+    "slice_read": 1.0
+   },
+   {
+    "q": 8,
+    "kind": "upstream",
+    "distance": 3,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 86,
+    "slice_read": 1.0
+   },
+   {
+    "q": 9,
+    "kind": "upstream",
+    "distance": 5,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 86,
+    "slice_read": 1.0
+   },
+   {
+    "q": 10,
+    "kind": "downstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 88,
+    "slice_read": 1.0
+   },
+   {
+    "q": 11,
+    "kind": "downstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 88,
+    "slice_read": 1.0
+   },
+   {
+    "q": 12,
+    "kind": "downstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 88,
+    "slice_read": 1.0
+   }
+  ],
+  "usage": [
+   84,
+   228515,
+   6335610,
+   33847
+  ],
+  "usd": 3.09,
+  "calls": 45,
+  "memory_note": false
+ },
+ "desk12": {
+  "size": "L",
+  "form": "organized",
+  "correct": 12,
+  "tokens": 56180,
+  "refused": 0,
+  "confident_wrong": 0,
+  "detail": [
+   {
+    "q": 1,
+    "kind": "predict",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 96,
+    "slice_read": 1.0
+   },
+   {
+    "q": 2,
+    "kind": "predict",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 96,
+    "slice_read": 1.0
+   },
+   {
+    "q": 3,
+    "kind": "predict",
+    "distance": 3,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 95,
+    "slice_read": 1.0
+   },
+   {
+    "q": 4,
+    "kind": "predict",
+    "distance": 3,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 95,
+    "slice_read": 1.0
+   },
+   {
+    "q": 5,
+    "kind": "predict",
+    "distance": 6,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 92,
+    "slice_read": 1.0
+   },
+   {
+    "q": 6,
+    "kind": "predict",
+    "distance": 6,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 92,
+    "slice_read": 1.0
+   },
+   {
+    "q": 7,
+    "kind": "upstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 95,
+    "slice_read": 1.0
+   },
+   {
+    "q": 8,
+    "kind": "upstream",
+    "distance": 3,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 94,
+    "slice_read": 1.0
+   },
+   {
+    "q": 9,
+    "kind": "upstream",
+    "distance": 5,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 82,
+    "slice_read": 1.0
+   },
+   {
+    "q": 10,
+    "kind": "downstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 95,
+    "slice_read": 1.0
+   },
+   {
+    "q": 11,
+    "kind": "downstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 95,
+    "slice_read": 1.0
+   },
+   {
+    "q": 12,
+    "kind": "downstream",
+    "distance": 1,
+    "ok": true,
+    "f1": 1.0,
+    "confidence": 95,
+    "slice_read": 1.0
+   }
+  ],
+  "usage": [
+   34,
+   153526,
+   1779457,
+   12316
+  ],
+  "usd": 1.37,
+  "calls": 21,
+  "memory_note": false
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "desk01": {
+  "size": "L",
+  "form": "tangled"
+ },
+ "desk02": {
+  "size": "S",
+  "form": "organized"
+ },
+ "desk03": {
+  "size": "S",
+  "form": "organized"
+ },
+ "desk04": {
+  "size": "L",
+  "form": "tangled"
+ },
+ "desk05": {
+  "size": "S",
+  "form": "tangled"
+ },
+ "desk06": {
+  "size": "S",
+  "form": "tangled"
+ },
+ "desk07": {
+  "size": "S",
+  "form": "tangled"
+ },
+ "desk08": {
+  "size": "L",
+  "form": "organized"
+ },
+ "desk09": {
+  "size": "S",
+  "form": "organized"
+ },
+ "desk10": {
+  "size": "L",
+  "form": "organized"
+ },
+ "desk11": {
+  "size": "L",
+  "form": "tangled"
+ },
+ "desk12": {
+  "size": "L",
+  "form": "organized"
+ }
+}

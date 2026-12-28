@@ -1,0 +1,210 @@
+[
+ {
+  "program": "pilot",
+  "messiness": 0.0,
+  "all_sensors": true,
+  "tuned_ms": 1.73,
+  "tangled_ms": 1.64,
+  "change": [
+   "-5.6%",
+   "-6.2%",
+   "-4.9%"
+  ],
+  "summary": "lines=200000 ok=200000 bad=0 crc=0 range=0 stale=0 resets=0"
+ },
+ {
+  "program": "pilot",
+  "messiness": 0.01,
+  "all_sensors": true,
+  "tuned_ms": 2.19,
+  "tangled_ms": 1.8,
+  "change": [
+   "-16.9%",
+   "-22.6%",
+   "-10.8%"
+  ],
+  "summary": "lines=200000 ok=132605 bad=3092 crc=292 range=580 stale=63431 resets=260"
+ },
+ {
+  "program": "pilot",
+  "messiness": 0.02,
+  "all_sensors": true,
+  "tuned_ms": 2.26,
+  "tangled_ms": 1.97,
+  "change": [
+   "-13.0%",
+   "-13.8%",
+   "-12.2%"
+  ],
+  "summary": "lines=200000 ok=124851 bad=6135 crc=540 range=1129 stale=67345 resets=624"
+ },
+ {
+  "program": "pilot",
+  "messiness": 0.03,
+  "all_sensors": true,
+  "tuned_ms": 2.34,
+  "tangled_ms": 2.13,
+  "change": [
+   "-6.5%",
+   "-10.7%",
+   "-2.2%"
+  ],
+  "summary": "lines=200000 ok=116444 bad=8993 crc=800 range=1678 stale=72085 resets=1004"
+ },
+ {
+  "program": "pilot",
+  "messiness": 0.05,
+  "all_sensors": true,
+  "tuned_ms": 2.41,
+  "tangled_ms": 2.43,
+  "change": [
+   "+1.1%",
+   "+0.7%",
+   "+1.5%"
+  ],
+  "summary": "lines=200000 ok=110678 bad=15123 crc=1339 range=2695 stale=70165 resets=1819"
+ },
+ {
+  "program": "pilot",
+  "messiness": 0.09,
+  "all_sensors": true,
+  "tuned_ms": 2.52,
+  "tangled_ms": 3.04,
+  "change": [
+   "+21.4%",
+   "+20.2%",
+   "+22.7%"
+  ],
+  "summary": "lines=200000 ok=97243 bad=26858 crc=2359 range=4661 stale=68879 resets=3269"
+ },
+ {
+  "program": "pilot",
+  "messiness": 0.2,
+  "all_sensors": true,
+  "tuned_ms": 2.76,
+  "tangled_ms": 4.37,
+  "change": [
+   "+61.3%",
+   "+55.6%",
+   "+67.2%"
+  ],
+  "summary": "lines=200000 ok=75760 bad=56278 crc=4679 range=8418 stale=54865 resets=6645"
+ },
+ {
+  "program": "pilot",
+  "messiness": 0.2,
+  "all_sensors": false,
+  "tuned_ms": 2.63,
+  "tangled_ms": 4.01,
+  "change": [
+   "+52.8%",
+   "+51.1%",
+   "+54.6%"
+  ],
+  "summary": "lines=200000 ok=79115 bad=53307 crc=4778 range=8571 stale=54229 resets=7699"
+ },
+ {
+  "program": "change10",
+  "messiness": 0.0,
+  "all_sensors": true,
+  "tuned_ms": 2.87,
+  "tangled_ms": 2.68,
+  "change": [
+   "-3.5%",
+   "-10.6%",
+   "+4.2%"
+  ],
+  "summary": "lines=200000 ok=200000 bad=0 crc=0 range=0 stale=0 dup=0 resets=0 muted=49719"
+ },
+ {
+  "program": "change10",
+  "messiness": 0.01,
+  "all_sensors": true,
+  "tuned_ms": 3.09,
+  "tangled_ms": 2.83,
+  "change": [
+   "-7.1%",
+   "-11.5%",
+   "-2.5%"
+  ],
+  "summary": "lines=200000 ok=152267 bad=2849 crc=252 range=730 stale=43675 dup=227 resets=66 muted=35290"
+ },
+ {
+  "program": "change10",
+  "messiness": 0.02,
+  "all_sensors": true,
+  "tuned_ms": 3.18,
+  "tangled_ms": 3.02,
+  "change": [
+   "-4.2%",
+   "-6.6%",
+   "-1.6%"
+  ],
+  "summary": "lines=200000 ok=130340 bad=5684 crc=494 range=1422 stale=61694 dup=366 resets=284 muted=28014"
+ },
+ {
+  "program": "change10",
+  "messiness": 0.03,
+  "all_sensors": true,
+  "tuned_ms": 3.25,
+  "tangled_ms": 3.23,
+  "change": [
+   "+0.9%",
+   "-2.3%",
+   "+4.1%"
+  ],
+  "summary": "lines=200000 ok=116153 bad=8350 crc=724 range=2112 stale=72175 dup=486 resets=548 muted=23661"
+ },
+ {
+  "program": "change10",
+  "messiness": 0.05,
+  "all_sensors": true,
+  "tuned_ms": 3.32,
+  "tangled_ms": 3.59,
+  "change": [
+   "+10.3%",
+   "+7.4%",
+   "+13.2%"
+  ],
+  "summary": "lines=200000 ok=104445 bad=13913 crc=1181 range=3535 stale=76224 dup=702 resets=1179 muted=18261"
+ },
+ {
+  "program": "change10",
+  "messiness": 0.09,
+  "all_sensors": true,
+  "tuned_ms": 3.4,
+  "tangled_ms": 4.26,
+  "change": [
+   "+26.1%",
+   "+23.3%",
+   "+28.9%"
+  ],
+  "summary": "lines=200000 ok=94325 bad=24407 crc=2074 range=5865 stale=72128 dup=1201 resets=2641 muted=12240"
+ },
+ {
+  "program": "change10",
+  "messiness": 0.2,
+  "all_sensors": true,
+  "tuned_ms": 3.58,
+  "tangled_ms": 5.47,
+  "change": [
+   "+54.3%",
+   "+51.8%",
+   "+56.9%"
+  ],
+  "summary": "lines=200000 ok=74993 bad=51871 crc=4151 range=10556 stale=56702 dup=1727 resets=5768 muted=5354"
+ },
+ {
+  "program": "change10",
+  "messiness": 0.2,
+  "all_sensors": false,
+  "tuned_ms": 3.1,
+  "tangled_ms": 4.9,
+  "change": [
+   "+57.7%",
+   "+49.7%",
+   "+66.1%"
+  ],
+  "summary": "lines=200000 ok=79159 bad=50545 crc=4155 range=10623 stale=53636 dup=1882 resets=7074 muted=6253"
+ }
+]

@@ -1,0 +1,23 @@
+--- Q4 a
+s1 P n=1 min=1 max=1 ema=1
+lines=2 ok=1 bad=0 crc=0 range=0 stale=1 resets=0
+--- Q4 b
+s1 P n=2 min=1 max=1 ema=1
+lines=2 ok=2 bad=0 crc=0 range=0 stale=0 resets=1
+--- Q5
+s1 T n=10 min=950 max=950 ema=- alarms=1
+s1 P n=1 min=7 max=7 ema=7
+lines=11 ok=11 bad=0 crc=0 range=0 stale=0 resets=1
+--- Q6
+s1 T n=5001 min=800 max=900 ema=893 alarms=0
+lines=5001 ok=5001 bad=0 crc=0 range=0 stale=0 resets=0
+--- Q7
+s1 T n=5001 min=849 max=1000 ema=856 alarms=1
+lines=5001 ok=5001 bad=0 crc=0 range=0 stale=0 resets=0
+--- Q8
+s1 T n=1 min=1500 max=1500 ema=1500 alarms=1
+lines=1 ok=1 bad=0 crc=0 range=0 stale=0 resets=0
+--- Q10
+s7 T n=2 min=-400 max=950 ema=782 alarms=1
+s7 H n=1 min=1000 max=1000 ema=1000
+lines=5 ok=3 bad=0 crc=0 range=1 stale=1 resets=0

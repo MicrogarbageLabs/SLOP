@@ -1,0 +1,89 @@
+{"cmd": ["files"], "tokens": 2388, "seen": [], "refused": false}
+{"cmd": ["search", "\\b663\\b"], "tokens": 606, "seen": [["amber_foundry.c", 239, 239], ["amber_tower.c", 74, 74], ["backup_condenser.c", 76, 76], ["channels.c", 6546, 6546], ["coastal_reservoir.c", 246, 246], ["cobalt_gantry.c", 24, 24], ["crimson_generator.c", 293, 293], ["front_pipeline.c", 72, 72], ["golden_pipeline.c", 152, 152], ["inland_mixer.c", 23, 23], ["main_digester.c", 115, 115], ["main_digester.c", 197, 197], ["main_generator.c", 119, 119], ["narrow_blower.c", 234, 234], ["quiet_plenum.c", 82, 82], ["quiet_turbine.c", 137, 137], ["rapid_crusher.c", 224, 224], ["remote_basin.c", 117, 117], ["right_basin.c", 273, 273], ["right_quarry.c", 116, 116], ["second_lathe.c", 68, 68], ["second_quarry.c", 65, 65], ["slow_silo.c", 74, 74], ["south_turbine.c", 144, 144], ["spare_compressor.c", 117, 117], ["spare_hopper.c", 284, 284], ["spare_tank.c", 256, 256], ["west_exchanger.c", 81, 81], ["west_tower.c", 217, 217]], "refused": false}
+{"cmd": ["files", "main"], "tokens": 536, "seen": [], "refused": false}
+{"cmd": ["show", "amber_basin.c", "1", "120"], "tokens": 1412, "seen": [["amber_basin.c", 1, 120]], "refused": false}
+{"cmd": ["show", "amber_basin.h", "1", "30"], "tokens": 457, "seen": [["amber_basin.h", 1, 30]], "refused": false}
+{"cmd": ["files", "units"], "tokens": 4, "seen": [], "refused": false}
+{"cmd": ["show", "units.h", "1", "90"], "tokens": 637, "seen": [["units.h", 1, 48]], "refused": false}
+{"cmd": ["show", "main.c", "1", "37"], "tokens": 446, "seen": [["main.c", 1, 37]], "refused": false}
+{"cmd": ["show", "channels.c", "1", "12"], "tokens": 129, "seen": [["channels.c", 1, 12]], "refused": false}
+{"cmd": ["show", "golden_pipeline.c", "1", "12"], "tokens": 104, "seen": [["golden_pipeline.c", 1, 12]], "refused": false}
+{"cmd": ["show", "golden_pipeline.c", "145", "205"], "tokens": 827, "seen": [["golden_pipeline.c", 145, 205]], "refused": false}
+{"cmd": ["search", "Channel (6566|4193|3273|2227|5779|6956|301|3215|6592|3205|5207):"], "tokens": 198, "seen": [["amber_pipeline.c", 199, 199], ["amber_reactor.c", 278, 278], ["ancient_chiller.c", 106, 106], ["ancient_lathe.c", 52, 52], ["backup_tower.c", 256, 256], ["cobalt_turbine.c", 50, 50], ["front_conveyor.c", 55, 55], ["light_reactor.c", 158, 158], ["rear_basin.c", 55, 55], ["second_silo.c", 298, 298], ["slow_foundry.c", 113, 113]], "refused": false}
+{"cmd": ["search", "channel (6956|301|3215|6592|3205|5207)\\b"], "tokens": 231, "seen": [["amber_pipeline.c", 16, 16], ["ancient_silo.c", 66, 66], ["copper_generator.c", 134, 134], ["crimson_reservoir.c", 158, 158], ["heavy_dryer.c", 58, 58], ["inland_pump.c", 277, 277], ["primary_manifold.c", 14, 14], ["silver_boiler.c", 15, 15]], "refused": false}
+{"cmd": ["search", "\\[(6592|3205|5207|6566|4193|3273|2227|5779|6956|301|3215)\\] = ", "channels.c"], "tokens": 537, "seen": [["channels.c", 6184, 6184], ["channels.c", 8110, 8110], ["channels.c", 9088, 9088], ["channels.c", 9098, 9098], ["channels.c", 9156, 9156], ["channels.c", 10076, 10076], ["channels.c", 11090, 11090], ["channels.c", 11662, 11662], ["channels.c", 12449, 12449], ["channels.c", 12475, 12475], ["channels.c", 12839, 12839]], "refused": false}
+{"cmd": ["show", "channels.c", "6546", "6546"], "tokens": 56, "seen": [["channels.c", 6546, 6546]], "refused": false}
+{"cmd": ["show", "channels.c", "10076", "10076"], "tokens": 48, "seen": [["channels.c", 10076, 10076]], "refused": false}
+{"cmd": ["show", "channels.c", "9156", "9156"], "tokens": 52, "seen": [["channels.c", 9156, 9156]], "refused": false}
+{"cmd": ["show", "channels.c", "12449", "12449"], "tokens": 48, "seen": [["channels.c", 12449, 12449]], "refused": false}
+{"cmd": ["show", "ancient_chiller.c", "106", "175"], "tokens": 959, "seen": [["ancient_chiller.c", 106, 175]], "refused": false}
+{"cmd": ["show", "amber_reactor.c", "278", "334"], "tokens": 779, "seen": [["amber_reactor.c", 278, 334]], "refused": false}
+{"cmd": ["show", "light_reactor.c", "158", "225"], "tokens": 1138, "seen": [["light_reactor.c", 158, 225]], "refused": false}
+{"cmd": ["show", "cobalt_turbine.c", "50", "110"], "tokens": 797, "seen": [["cobalt_turbine.c", 50, 110]], "refused": false}
+{"cmd": ["show", "rear_basin.c", "55", "120"], "tokens": 925, "seen": [["rear_basin.c", 55, 120]], "refused": false}
+{"cmd": ["show", "slow_foundry.c", "113", "175"], "tokens": 809, "seen": [["slow_foundry.c", 113, 175]], "refused": false}
+{"cmd": ["show", "front_conveyor.c", "55", "115"], "tokens": 736, "seen": [["front_conveyor.c", 55, 115]], "refused": false}
+{"cmd": ["show", "second_silo.c", "298", "350"], "tokens": 651, "seen": [["second_silo.c", 298, 348]], "refused": false}
+{"cmd": ["show", "amber_pipeline.c", "199", "250"], "tokens": 492, "seen": [["amber_pipeline.c", 199, 250]], "refused": false}
+{"cmd": ["show", "ancient_lathe.c", "52", "115"], "tokens": 720, "seen": [["ancient_lathe.c", 52, 115]], "refused": false}
+{"cmd": ["show", "backup_tower.c", "256", "320"], "tokens": 849, "seen": [["backup_tower.c", 256, 320]], "refused": false}
+{"cmd": ["search", "amber_pipeline_speed_|ancient_lathe_flow_|backup_tower_load_", ".c"], "tokens": 888, "seen": [["amber_pipeline.c", 43, 43], ["amber_pipeline.c", 217, 217], ["amber_pipeline.c", 224, 224], ["amber_pipeline.c", 229, 229], ["ancient_lathe.c", 78, 78], ["ancient_lathe.c", 89, 89], ["ancient_lathe.c", 94, 94], ["ancient_lathe.c", 99, 99], ["ancient_lathe.c", 104, 104], ["backup_tower.c", 285, 285], ["backup_tower.c", 299, 299], ["backup_tower.c", 304, 304], ["backup_tower.c", 309, 309], ["channels.c", 4776, 4776], ["channels.c", 9088, 9088], ["channels.c", 11090, 11090], ["channels.c", 12475, 12475], ["copper_generator.c", 166, 166], ["crimson_reservoir.c", 183, 183], ["heavy_dryer.c", 82, 82], ["heavy_pipeline.c", 108, 108], ["inland_pump.c", 307, 307], ["primary_manifold.c", 53, 53], ["silver_boiler.c", 46, 46]], "refused": false}
+{"cmd": ["show", "inland_pump.c", "275", "278"], "tokens": 38, "seen": [["inland_pump.c", 275, 278]], "refused": false}
+{"cmd": ["show", "copper_generator.c", "131", "135"], "tokens": 40, "seen": [["copper_generator.c", 131, 135]], "refused": false}
+{"cmd": ["show", "primary_manifold.c", "11", "15"], "tokens": 65, "seen": [["primary_manifold.c", 11, 15]], "refused": false}
+{"cmd": ["show", "silver_boiler.c", "12", "16"], "tokens": 46, "seen": [["silver_boiler.c", 12, 16]], "refused": false}
+{"cmd": ["show", "amber_pipeline.c", "12", "18"], "tokens": 70, "seen": [["amber_pipeline.c", 12, 18]], "refused": false}
+{"cmd": ["show", "crimson_reservoir.c", "155", "160"], "tokens": 46, "seen": [["crimson_reservoir.c", 155, 160]], "refused": false}
+{"cmd": ["show", "heavy_dryer.c", "55", "60"], "tokens": 40, "seen": [["heavy_dryer.c", 55, 60]], "refused": false}
+{"cmd": ["search", "Channel (3423|4207|2728|2276|3177|3296|530|2688|84):"], "tokens": 172, "seen": [["ancient_chamber.c", 13, 13], ["ancient_turbine.c", 227, 227], ["central_foundry.c", 125, 125], ["central_reservoir.c", 17, 17], ["front_plenum.c", 175, 175], ["quiet_depot.c", 167, 167], ["right_digester.c", 108, 108], ["shallow_silo.c", 66, 66], ["west_reactor.c", 129, 129]], "refused": false}
+{"cmd": ["show", "front_plenum.c", "175", "250"], "tokens": 1091, "seen": [["front_plenum.c", 175, 250]], "refused": false}
+{"cmd": ["show", "shallow_silo.c", "66", "135"], "tokens": 827, "seen": [["shallow_silo.c", 66, 135]], "refused": false}
+{"cmd": ["show", "ancient_turbine.c", "227", "290"], "tokens": 808, "seen": [["ancient_turbine.c", 227, 290]], "refused": false}
+{"cmd": ["show", "west_reactor.c", "129", "200"], "tokens": 1031, "seen": [["west_reactor.c", 129, 200]], "refused": false}
+{"cmd": ["search", "speed\\.", "amber_pipeline.c"], "tokens": 175, "seen": [["amber_pipeline.c", 199, 199], ["amber_pipeline.c", 219, 219], ["amber_pipeline.c", 220, 220], ["amber_pipeline.c", 221, 221], ["amber_pipeline.c", 226, 226], ["amber_pipeline.c", 231, 231]], "refused": false}
+{"cmd": ["search", "flow\\.", "ancient_lathe.c"], "tokens": 357, "seen": [["ancient_lathe.c", 52, 52], ["ancient_lathe.c", 80, 80], ["ancient_lathe.c", 81, 81], ["ancient_lathe.c", 82, 82], ["ancient_lathe.c", 83, 83], ["ancient_lathe.c", 84, 84], ["ancient_lathe.c", 85, 85], ["ancient_lathe.c", 86, 86], ["ancient_lathe.c", 91, 91], ["ancient_lathe.c", 96, 96], ["ancient_lathe.c", 101, 101], ["ancient_lathe.c", 106, 106]], "refused": false}
+{"cmd": ["search", "load\\.", "backup_tower.c"], "tokens": 430, "seen": [["backup_tower.c", 256, 256], ["backup_tower.c", 287, 287], ["backup_tower.c", 288, 288], ["backup_tower.c", 289, 289], ["backup_tower.c", 291, 291], ["backup_tower.c", 292, 292], ["backup_tower.c", 293, 293], ["backup_tower.c", 294, 294], ["backup_tower.c", 295, 295], ["backup_tower.c", 296, 296], ["backup_tower.c", 301, 301], ["backup_tower.c", 306, 306], ["backup_tower.c", 311, 311]], "refused": false}
+{"cmd": ["show", "quiet_depot.c", "167", "235"], "tokens": 864, "seen": [["quiet_depot.c", 167, 235]], "refused": false}
+{"cmd": ["show", "right_digester.c", "108", "170"], "tokens": 739, "seen": [["right_digester.c", 108, 170]], "refused": false}
+{"cmd": ["show", "central_foundry.c", "125", "190"], "tokens": 989, "seen": [["central_foundry.c", 125, 190]], "refused": false}
+{"cmd": ["show", "central_reservoir.c", "17", "80"], "tokens": 872, "seen": [["central_reservoir.c", 17, 80]], "refused": false}
+{"cmd": ["show", "ancient_chamber.c", "13", "75"], "tokens": 723, "seen": [["ancient_chamber.c", 13, 75]], "refused": false}
+{"cmd": ["search", "Channel (3472|2539|5738|7267|552|7997|4889|1951|3097):"], "tokens": 155, "seen": [["amber_blower.c", 230, 230], ["ancient_blower.c", 281, 281], ["cobalt_depot.c", 63, 63], ["iron_tank.c", 66, 66], ["left_crane.c", 133, 133], ["left_depot.c", 59, 59], ["lower_tower.c", 68, 68], ["upper_crane.c", 278, 278], ["upper_press.c", 15, 15]], "refused": false}
+{"cmd": ["show", "amber_blower.c", "230", "295"], "tokens": 736, "seen": [["amber_blower.c", 230, 295]], "refused": false}
+{"cmd": ["show", "ancient_blower.c", "281", "340"], "tokens": 822, "seen": [["ancient_blower.c", 281, 340]], "refused": false}
+{"cmd": ["show", "cobalt_depot.c", "63", "125"], "tokens": 844, "seen": [["cobalt_depot.c", 63, 125]], "refused": false}
+{"cmd": ["show", "iron_tank.c", "66", "125"], "tokens": 648, "seen": [["iron_tank.c", 66, 125]], "refused": false}
+{"cmd": ["show", "left_crane.c", "133", "195"], "tokens": 745, "seen": [["left_crane.c", 133, 195]], "refused": false}
+{"cmd": ["show", "left_depot.c", "59", "120"], "tokens": 822, "seen": [["left_depot.c", 59, 120]], "refused": false}
+{"cmd": ["show", "lower_tower.c", "68", "130"], "tokens": 769, "seen": [["lower_tower.c", 68, 130]], "refused": false}
+{"cmd": ["show", "upper_crane.c", "278", "335"], "tokens": 734, "seen": [["upper_crane.c", 278, 335]], "refused": false}
+{"cmd": ["show", "upper_press.c", "15", "80"], "tokens": 856, "seen": [["upper_press.c", 15, 80]], "refused": false}
+{"cmd": ["search", "Channel (4162|34|4445|3351|7489|3305|4222|3892):"], "tokens": 146, "seen": [["central_blower.c", 226, 226], ["central_crusher.c", 63, 63], ["coastal_basin.c", 279, 279], ["golden_kiln.c", 279, 279], ["inland_dryer.c", 234, 234], ["inner_furnace.c", 170, 170], ["iron_kiln.c", 226, 226], ["lower_foundry.c", 210, 210]], "refused": false}
+{"cmd": ["show", "central_blower.c", "226", "285"], "tokens": 694, "seen": [["central_blower.c", 226, 285]], "refused": false}
+{"cmd": ["show", "central_crusher.c", "63", "125"], "tokens": 677, "seen": [["central_crusher.c", 63, 125]], "refused": false}
+{"cmd": ["show", "coastal_basin.c", "279", "335"], "tokens": 608, "seen": [["coastal_basin.c", 279, 328]], "refused": false}
+{"cmd": ["show", "golden_kiln.c", "279", "335"], "tokens": 527, "seen": [["golden_kiln.c", 279, 324]], "refused": false}
+{"cmd": ["show", "inland_dryer.c", "234", "285"], "tokens": 647, "seen": [["inland_dryer.c", 234, 285]], "refused": false}
+{"cmd": ["show", "inner_furnace.c", "170", "230"], "tokens": 906, "seen": [["inner_furnace.c", 170, 230]], "refused": false}
+{"cmd": ["show", "iron_kiln.c", "226", "280"], "tokens": 532, "seen": [["iron_kiln.c", 226, 280]], "refused": false}
+{"cmd": ["show", "lower_foundry.c", "210", "270"], "tokens": 697, "seen": [["lower_foundry.c", 210, 270]], "refused": false}
+{"cmd": ["search", "Channel (7050|7781|3539|8173|395|6701|5780):"], "tokens": 124, "seen": [["broad_mixer.c", 70, 70], ["copper_reservoir.c", 282, 282], ["left_basin.c", 277, 277], ["light_turbine.c", 249, 249], ["rear_basin.c", 109, 109], ["right_valve.c", 250, 250], ["second_tank.c", 15, 15]], "refused": false}
+{"cmd": ["show", "rear_basin.c", "113", "185"], "tokens": 917, "seen": [["rear_basin.c", 113, 185]], "refused": false}
+{"cmd": ["show", "broad_mixer.c", "70", "130"], "tokens": 916, "seen": [["broad_mixer.c", 70, 130]], "refused": false}
+{"cmd": ["show", "copper_reservoir.c", "282", "345"], "tokens": 947, "seen": [["copper_reservoir.c", 282, 345]], "refused": false}
+{"cmd": ["show", "left_basin.c", "277", "335"], "tokens": 751, "seen": [["left_basin.c", 277, 334]], "refused": false}
+{"cmd": ["show", "light_turbine.c", "249", "310"], "tokens": 796, "seen": [["light_turbine.c", 249, 310]], "refused": false}
+{"cmd": ["show", "right_valve.c", "250", "310"], "tokens": 658, "seen": [["right_valve.c", 250, 304]], "refused": false}
+{"cmd": ["show", "second_tank.c", "15", "75"], "tokens": 807, "seen": [["second_tank.c", 15, 75]], "refused": false}
+{"cmd": ["search", "Channel (5352|2703):"], "tokens": 45, "seen": [["front_separator.c", 163, 163], ["upper_depot.c", 11, 11]], "refused": false}
+{"cmd": ["search", "Channel (351|3298|3275|7939|7753|5067|5151|6083|7889|3883|69|4774):"], "tokens": 224, "seen": [["amber_basin.c", 164, 164], ["amber_chiller.c", 154, 154], ["cobalt_dryer.c", 155, 155], ["crimson_condenser.c", 136, 136], ["inland_gantry.c", 258, 258], ["light_reactor.c", 262, 262], ["modern_press.c", 72, 72], ["narrow_filter.c", 229, 229], ["primary_digester.c", 284, 284], ["rear_furnace.c", 67, 67], ["right_digester.c", 194, 194], ["upper_dryer.c", 65, 65]], "refused": false}
+{"cmd": ["show", "front_separator.c", "163", "225"], "tokens": 804, "seen": [["front_separator.c", 163, 225]], "refused": false}
+{"cmd": ["show", "upper_depot.c", "11", "75"], "tokens": 728, "seen": [["upper_depot.c", 11, 75]], "refused": false}
+{"cmd": ["show", "amber_basin.c", "160", "212"], "tokens": 603, "seen": [["amber_basin.c", 160, 212]], "refused": false}
+{"cmd": ["show", "light_reactor.c", "262", "318"], "tokens": 623, "seen": [["light_reactor.c", 262, 317]], "refused": false}
+{"cmd": ["show", "rear_furnace.c", "67", "125"], "tokens": 609, "seen": [["rear_furnace.c", 67, 125]], "refused": false}
+{"cmd": ["show", "right_digester.c", "194", "240"], "tokens": 552, "seen": [["right_digester.c", 194, 240]], "refused": false}
+{"cmd": ["show", "upper_dryer.c", "65", "120"], "tokens": 718, "seen": [["upper_dryer.c", 65, 120]], "refused": false}
+{"cmd": ["show", "amber_chiller.c", "154", "215"], "tokens": 895, "seen": [["amber_chiller.c", 154, 215]], "refused": false}
+{"cmd": ["show", "crimson_condenser.c", "136", "200"], "tokens": 808, "seen": [["crimson_condenser.c", 136, 200]], "refused": false}
+{"cmd": ["show", "inland_gantry.c", "258", "325"], "tokens": 616, "seen": [["inland_gantry.c", 258, 309]], "refused": false}

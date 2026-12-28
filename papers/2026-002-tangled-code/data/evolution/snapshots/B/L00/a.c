@@ -1,0 +1,172 @@
+#include <stddef.h>
+#include <stdint.h>
+#include <string.h>
+#include <immintrin.h>
+typedef uint32_t u; typedef uint8_t b; typedef int32_t i;
+typedef struct{b s[32];uint64_t m;uint64_t c;b z[16];}E;
+#define KK 0x18271e31u
+#define KB 22
+#define HB 1536
+static E e[1<<(32-KB)] __attribute__((aligned(64)));
+static uint16_t x[256] __attribute__((aligned(64)));
+typedef struct{i n,m,x,e;i a;u b;}S;
+typedef struct{S s[3];i t;i c;}R;
+static R r[1024] __attribute__((aligned(64)));
+static __m256i c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,d0,d1,d2,d3,d4,d5,d6,d7,d8,d9;
+typedef struct{u a[2][136],b[2][136],c[2][136],d[2][136];const b*p[2][136];__m256i w[136],x[136];uint64_t q[280];u m[136];}Z0;
+static Z0 zz[2] __attribute__((aligned(64)));
+static u q[5];
+__attribute__((constructor)) static void z(void){
+#define BB(...) _mm256_broadcastsi128_si256(_mm_setr_epi8(__VA_ARGS__))
+#define DD _mm256_set1_epi32
+ c0=_mm256_set1_epi8(44);c1=_mm256_set1_epi8(10);c2=_mm256_set1_epi8(48);c3=_mm256_set1_epi8(9);
+ c4=_mm256_set1_epi16(0x010a);c5=DD(0x00010064);
+ c6=BB(9,9,9,9,9,9,9,9,127,9,9,9,0x56,0x56,9,9);
+ c7=BB(10,1,10,1,10,1,10,1,1,0,0,0,1,127,0,0);
+ c8=_mm256_broadcastsi128_si256(_mm_setr_epi16(100,1,100,1,1,0,1,0));
+ c9=_mm256_broadcastsi128_si256(_mm_setr_epi16(10000,1,1,16384,10000,1,16384,1));
+ d0=BB(-1,-1,-1,-1,-1,-1,-1,-1,-1,0,0,-1,0,0,-1,-1);
+ d1=BB(0,1,2,3,4,5,6,7,8,9,0x51,0x52,0x53,0x54,0x55,0x56);
+ d2=_mm256_setr_epi32(0x60<<14,0x64<<14,-1,-1,-1,-1,0x78<<14,-1);
+ d3=_mm256_setr_epi32(999999,999999,0,0,0,0,1000,0);
+ d4=_mm256_setr_epi32(999999,1500,0,0,0,0,1000,0);
+ d5=_mm256_setr_epi32(24,0,0,0,0,0,48,0);
+ d6=_mm256_setr_epi8(0,1,0,1,4,5,4,5,8,9,8,9,12,13,12,13,2,3,2,3,6,7,6,7,10,11,10,11,14,15,14,15);
+ d7=DD(0x2c);d8=DD(0x7f01);d9=DD(10000);
+ for(i j=0;j<256;j++)x[j]=(b)"0123456789abcdef"[j>>4]|"0123456789abcdef"[j&15]<<8;
+ for(i j=256;j<1024;j++)r[j].t=j-1000u<2?0:2147483647;
+ for(i f=1;f<10;f++)for(i g=1;g<4;g++)for(i h=1;h<8;h++){
+  i c=f+1+g,d=c+3+h;u m=1u<<f|1u<<c|1u<<(c+2)|1u<<d|1u<<(d+3);E*w=e+(m*KK>>KB);
+  memset(w,128,32);w->m=m|(uint64_t)((f+g+h)&1?0:0x30)<<32;w->c=c;
+  for(i j=0;j<f;j++)w->s[12-f+j]=j;
+  for(i j=0;j<g;j++)w->s[16-g+j]=f+1+j;
+  for(i j=0;j<h;j++)w->s[24-h+j]=3+j;
+  w->s[24]=1;w->s[25]=3;if(h>6)w->s[26]=2;w->s[28]=4+h;w->s[29]=5+h;
+ }
+}
+__attribute__((noinline)) static const b*y(const b*p,const b*f){
+ const b*n=memchr(p,10,f-p),*o=p;if(!n)n=f;
+ u T=0,s=0,v=0,g=0,c=0,k,w;i j,V;
+ for(j=0;o<n&&(k=*o-48u)<10;o++,j++){if(j==9)goto B;T=T*10+k;c^=*o;}
+ if(!j||o==n||*o!=44)goto B;
+ o++;for(j=0;o<n&&(k=*o-48u)<10;o++,j++){if(j==3)goto B;s=s*10+k;c^=*o;}
+ if(!j||s>255||n-o<7||*o!=44||o[2]!=44)goto B;
+ w=o[1];c^=w;if(w=='T')w=0;else if(w=='P')w=1;else if(w=='H')w=2;else goto B;
+ o+=3;if(*o==45)g=1,c^=45,o++;
+ for(j=0;o<n&&(k=*o-48u)<10;o++,j++){if(j==6)goto B;v=v*10+k;c^=*o;}
+ if(!j||n-o!=3||*o!=44)goto B;
+ for(j=1;j<3;j++){k=o[j];if(!(k-48<10||k-97<6))goto B;}
+ c^=44;if(o[1]!=(x[c]&255)||o[2]!=x[c]>>8){q[1]++;goto Q;}
+ V=g?-(i)v:(i)v;
+ if((w==1&&V<0)||(w==2&&(u)V>1000)){q[2]++;goto Q;}
+ {R*a=r+s;S*d=a->s+w;
+ if((i)T<=a->t){if(a->t-(i)T<=1000000){q[3]++;goto Q;}
+  q[4]++;for(j=0;j<3;j++)a->s[j].e=-2147483647-1;a->s[0].a=900;a->s[0].b=1u<<30;}
+ a->t=T;if(!w)V=V<-400?-400:V>1500?1500:V;
+ d->n++;if(V<d->m)d->m=V;if(V>d->x)d->x=V;
+ if(d->e==-2147483647-1)d->e=V;else d->e+=(V-d->e)/8;
+ if((u)(d->e-d->a)<d->b){if(d->a==900)a->c++,d->a=-(1<<20),d->b=(1<<20)+850;else d->a=900,d->b=1u<<30;}
+ goto Q;}
+ B:q[0]++;
+ Q:return n+(n<f);
+}
+static char*w(char*o,uint64_t v){char a[24];i n=24;do a[--n]=48+v%10;while(v/=10);memcpy(o,a+n,24-n);return o+24-n;}
+static char*W(char*o,i v){if(v<0)*o++=45,v=-v;return w(o,v);}
+#define L(a) (memcpy(o,a,sizeof(a)-1),o+=sizeof(a)-1)
+#define F(Y,P,J,Z,m,g) __m256i m##0=_mm256_loadu_si256((const void*)P);\
+ u m##1=_mm256_movemask_epi8(_mm256_cmpeq_epi8(m##0,c1))|1u<<31,m=_mm256_movemask_epi8(_mm256_cmpeq_epi8(m##0,c0));\
+ m=(m|m##1)&(m##1^(m##1-1));const E*g=e+(m*KK>>KB);const b*m##2=P,*m##3=P+g->c;\
+ Y->p[Z][J]=P;P=P+__builtin_ctz(m##1)+1;
+#define V(p) _mm_loadu_si128((const void*)(p))
+#define VV(p,q) _mm256_inserti128_si256(_mm256_castsi128_si256(V(p)),V(q),1)
+#define H(J,N0,N1) HH(y0,p,P,J,N0,N1)HH((y0+1),t0,t1,J,N0,N1)
+#define HH(Y,p,P,J,N0,N1) {F(Y,p,n+J,0,m,g)F(Y,P,n+J,1,M,G)\
+ Y->q[2*n+N0]=g->m^m;Y->q[2*n+N1]=G->m^M;\
+ __m256i a=_mm256_shuffle_epi8(_mm256_xor_si256(VV(m2,M2),c2),VV(g->s,G->s));\
+ __m256i d=_mm256_shuffle_epi8(_mm256_xor_si256(VV(m3,M3),c2),VV(g->s+16,G->s+16));\
+ Y->m[n+J]=_mm256_movemask_epi8(_mm256_cmpeq_epi8(_mm256_or_si256(_mm256_subs_epu8(a,c3),_mm256_subs_epu8(d,c6)),_mm256_setzero_si256()));\
+ _mm256_store_si256(Y->x+n+J,_mm256_xor_si256(a,_mm256_and_si256(d,d0)));\
+ a=_mm256_madd_epi16(_mm256_maddubs_epi16(a,c4),c5);d=_mm256_madd_epi16(_mm256_maddubs_epi16(d,c7),c8);\
+ _mm256_store_si256(Y->w+n+J,_mm256_madd_epi16(_mm256_packus_epi32(a,d),c9));}
+#define SS(a,b,c) _mm256_castps_si256(_mm256_shuffle_ps(_mm256_castsi256_ps(a),_mm256_castsi256_ps(b),c))
+#define BL(a,b,c) _mm256_castps_si256(_mm256_blendv_ps(_mm256_castsi256_ps(a),_mm256_castsi256_ps(b),_mm256_castsi256_ps(c)))
+#define UN(k,j) {u h=Y->c[k][j]-80000;if(h<81)q[h?2:0]--,Q++;}
+#define SX(h,a) _mm_store_si128((void*)(h[0]+j),_mm256_castsi256_si128(a));_mm_store_si128((void*)(h[1]+j),_mm256_extracti128_si256(a,1));
+size_t process(const char*I,size_t N,char*O,size_t C){
+ (void)C;const b*p=(const b*)I,*f=p+N;i j,k;i Q=0;Z0*const y0=zz;
+ memset(q,0,20);
+ for(j=0;j<256;j++){R*a=r+j;for(k=0;k<3;k++)a->s[k]=(S){0,2147483647,-2147483647-1,-2147483647-1,0,0};a->s[0].a=900;a->s[0].b=1u<<30;a->t=-1;a->c=0;}
+ while(f-p>12288){
+  const b*o=memchr(p+HB,10,f-p-HB);if(!o||f-o<12288)break;
+  const b*P=++o,*o1=memchr(o+HB,10,f-o-HB);if(!o1||f-o1<8192)break;
+  const b*t0=++o1,*o2=memchr(o1+HB,10,f-o1-HB);if(!o2||f-o2<32*132+65)break;
+  const b*t1=++o2;i n=0;
+  do{H(0,0,2)H(1,1,3)H(2,4,6)H(3,5,7)n+=4;}while(((p<o)|(P<o1)|(t0<o2))&&n<132);
+  const char*pf=(const char*)((uintptr_t)t1&~63)+6144;
+  for(Z0*Y=y0;Y<y0+2;Y++)for(j=0;j<n;j+=4){
+   _mm_prefetch(pf,_MM_HINT_T1);_mm_prefetch(pf+64,_MM_HINT_T1);_mm_prefetch(pf+128,_MM_HINT_T1);pf+=192;
+   __m256i a=_mm256_unpacklo_epi32(Y->w[j],Y->w[j+1]),c=_mm256_unpacklo_epi32(Y->w[j+2],Y->w[j+3]),d=_mm256_unpackhi_epi32(Y->w[j],Y->w[j+1]),g=_mm256_unpackhi_epi32(Y->w[j+2],Y->w[j+3]);
+   __m256i A=_mm256_unpacklo_epi64(a,c),B=_mm256_unpackhi_epi64(a,c),v=_mm256_unpacklo_epi64(d,g),M=_mm256_unpackhi_epi64(d,g);
+   a=_mm256_xor_si256(_mm256_unpacklo_epi64(Y->x[j],Y->x[j+1]),_mm256_unpackhi_epi64(Y->x[j],Y->x[j+1]));
+   c=_mm256_xor_si256(_mm256_unpacklo_epi64(Y->x[j+2],Y->x[j+3]),_mm256_unpackhi_epi64(Y->x[j+2],Y->x[j+3]));
+   a=_mm256_xor_si256(SS(a,c,0x88),SS(a,c,0xdd));
+   c=_mm256_load_si256((void*)(Y->q+2*j));d=_mm256_load_si256((void*)(Y->q+2*j+4));
+   g=SS(c,d,0x88);c=SS(c,d,0xdd);
+   a=_mm256_xor_si256(a,_mm256_srli_epi32(a,16));a=_mm256_xor_si256(a,_mm256_srli_epi32(a,8));
+   a=_mm256_xor_si256(a,_mm256_xor_si256(c,d7));
+   a=_mm256_or_si256(_mm256_and_si256(_mm256_srli_epi32(a,4),DD(15)),_mm256_and_si256(_mm256_slli_epi32(a,8),DD(3840)));
+   a=_mm256_maddubs_epi16(_mm256_shuffle_epi8(d1,a),d8);
+   c=_mm256_srli_epi32(M,16);
+   a=_mm256_cmpeq_epi32(M,_mm256_or_si256(a,_mm256_permutevar8x32_epi32(d2,c)));
+   d=_mm256_shuffle_epi8(_mm256_broadcastsi128_si256(_mm_load_si128((void*)(Y->m+j))),d6);
+   __m256i e0=_mm256_cmpeq_epi32(g,_mm256_setzero_si256()),e1=_mm256_and_si256(e0,_mm256_cmpeq_epi32(d,DD(-1)));
+   a=_mm256_and_si256(a,e1);
+   e1=_mm256_andnot_si256(_mm256_or_si256(e1,_mm256_or_si256(g,_mm256_andnot_si256(_mm256_slli_epi32(d,22),e0))),DD(-1));
+   e0=_mm256_cmpgt_epi32(v,_mm256_permutevar8x32_epi32(d3,c));
+   d=_mm256_and_si256(_mm256_and_si256(a,e0),_mm256_cmpgt_epi32(DD(256<<14),B));
+   a=_mm256_andnot_si256(e0,a);
+   v=_mm256_min_epi32(v,_mm256_permutevar8x32_epi32(d4,c));
+   A=_mm256_and_si256(a,_mm256_add_epi32(_mm256_mullo_epi32(A,d9),_mm256_and_si256(B,DD(16383))));
+   B=_mm256_and_si256(_mm256_or_si256(_mm256_srli_epi32(B,14),_mm256_xor_si256(a,DD(-1))),DD(1023));
+   B=BL(BL(B,DD(1000),e1),DD(1001),d);
+   {u f0=_mm256_movemask_ps(_mm256_castsi256_ps(e1)),f1=_mm256_movemask_ps(_mm256_castsi256_ps(d));f0=__builtin_popcount(f0);f1=__builtin_popcount(f1);q[0]+=f0;q[2]+=f1;Q-=f0+f1;}
+   B=_mm256_add_epi32(_mm256_slli_epi32(B,6),_mm256_slli_epi32(B,4));
+   c=_mm256_add_epi32(B,_mm256_permutevar8x32_epi32(d5,c));
+   SX(Y->a,A)SX(Y->b,v)SX(Y->c,B)SX(Y->d,c)
+  }
+  const b*cc[4]={p,P,t0,t1},*oo[4]={o,o1,o2,(const b*)-1};
+  for(i K=0;K<4;K++){
+   Z0*Y=y0+(K>>1);k=K&1;P=cc[K];
+   i l=n;while(l&&Y->p[k][l-1]>=oo[K]){l--;UN(k,l)}
+   Z0*D=(Z0*)((u*)Y+136*k);char*r0=(char*)r;__asm__("":"+r"(D),"+r"(r0));
+   for(j=0;j<l;){
+    i T=D->a[0][j],v=D->b[0][j];R*z=(R*)(r0+D->c[0][j]);S*s=(S*)(r0+D->d[0][j]);
+    i Z=z->t-T,U;
+    if(__builtin_expect(Z>1000000,0)||__builtin_expect((U=s->e)==-2147483647-1,0)){
+     const b*w=y(Y->p[k][j],f);j++;q[3]--;
+     while(j<l&&Y->p[k][j]<w){UN(k,j)j++,q[3]--;}
+     if(w>P)P=w;
+     continue;}
+    __asm__("test %2,%2\n\tcmovns %3,%0\n\tcmovns %4,%1":"+&r"(v),"+&r"(T):"r"(Z),"r"(U),"m"(z->t):"cc");
+    Z>>=31;z->t=T;s->n-=Z;Q+=Z;
+    if(__builtin_expect(v<s->m,0))s->m=v;
+    if(__builtin_expect(v>s->x,0))s->x=v;
+    v-=U;v=(v+(i)((u)v>>31<<3)-(i)((u)v>>31))>>3;U+=v;s->e=U;
+    if(__builtin_expect((u)(U-s->a)<s->b,0)){if(s->a==900)z->c++,s->a=-(1<<20),s->b=(1<<20)+850;else s->a=900,s->b=1u<<30;}
+    j++;
+   }
+   q[3]+=l;
+   if(K<3&&cc[K]<oo[K]){for(K++;K<4;K++)for(j=0;j<n;j++){Y=y0+(K>>1);UN(K&1,j)}break;}
+  }
+  p=P;
+ }
+ while(p<f)p=y(p,f);
+ q[3]+=Q;
+ char*o=O;uint64_t K=0;
+ for(j=0;j<256;j++)for(k=0;k<3;k++){S*s=r[j].s+k;if(!s->n)continue;K+=(u)s->n;
+  *o++='s';o=w(o,j);*o++=32;*o++="TPH"[k];L(" n=");o=w(o,(u)s->n);L(" min=");o=W(o,s->m);L(" max=");o=W(o,s->x);L(" ema=");
+  if(s->e==-2147483647-1)*o++=45;else o=W(o,s->e);
+  if(!k){L(" alarms=");o=w(o,(u)r[j].c);}*o++=10;}
+ L("lines=");o=w(o,K+q[0]+q[1]+q[2]+q[3]);L(" ok=");o=w(o,K);L(" bad=");o=w(o,q[0]);L(" crc=");o=w(o,q[1]);L(" range=");o=w(o,q[2]);L(" stale=");o=w(o,q[3]);L(" resets=");o=w(o,q[4]);*o++=10;
+ return o-O;
+}

@@ -1,0 +1,7 @@
+{"cmd": ["files"], "tokens": 12, "seen": [], "refused": false}
+{"cmd": ["show", "k.c", "1", "32"], "tokens": 602, "seen": [["k.c", 1, 32]], "refused": false}
+{"cmd": ["show", "m.c", "1", "9"], "tokens": 212, "seen": [["m.c", 1, 9]], "refused": false}
+{"cmd": ["show", "t.h", "1", "5"], "tokens": 62, "seen": [["t.h", 1, 5]], "refused": false}
+{"cmd": ["show", "t00.c", "1", "60"], "tokens": 3249, "seen": [["t00.c", 1, 60]], "refused": false}
+{"cmd": ["show", "t00.c", "61", "115"], "tokens": 3199, "seen": [["t00.c", 61, 115]], "refused": false}
+{"cmd": ["show", "t00.c", "116", "164"], "tokens": 2631, "seen": [["t00.c", 116, 164]], "refused": false}

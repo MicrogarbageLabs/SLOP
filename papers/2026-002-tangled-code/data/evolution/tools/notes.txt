@@ -1,0 +1,4 @@
+B change 5: one failed post-edit public run (98304 = 1024*96 reject-slot constant missed when record grew to 128 bytes), fixed by the same agent before hand-in
+B change 6: one build failure and one failed post-edit public run (25/30, logic error in first design), fixed before hand-in
+B change 8: one build failure, fixed before hand-in
+B change 10: one build failure, fixed before hand-in

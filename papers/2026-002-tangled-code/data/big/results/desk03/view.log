@@ -1,0 +1,21 @@
+{"cmd": ["files"], "tokens": 146, "seen": [], "refused": false}
+{"cmd": ["show", "main.c", "1", "40"], "tokens": 446, "seen": [["main.c", 1, 37]], "refused": false}
+{"cmd": ["show", "units.h", "1", "50"], "tokens": 637, "seen": [["units.h", 1, 48]], "refused": false}
+{"cmd": ["show", "channels.c", "1", "95"], "tokens": 3206, "seen": [["channels.c", 1, 93]], "refused": false}
+{"cmd": ["show", "channels.h", "1", "21"], "tokens": 174, "seen": [["channels.h", 1, 21]], "refused": false}
+{"cmd": ["show", "broad_reservoir.h", "1", "28"], "tokens": 456, "seen": [["broad_reservoir.h", 1, 28]], "refused": false}
+{"cmd": ["show", "broad_reservoir.c", "1", "302"], "tokens": 3886, "seen": [["broad_reservoir.c", 1, 302]], "refused": false}
+{"cmd": ["show", "modern_hopper.h", "1", "20"], "tokens": 277, "seen": [["modern_hopper.h", 1, 20]], "refused": false}
+{"cmd": ["show", "modern_hopper.c", "1", "164"], "tokens": 2041, "seen": [["modern_hopper.c", 1, 164]], "refused": false}
+{"cmd": ["show", "crimson_separator.h", "1", "29"], "tokens": 492, "seen": [["crimson_separator.h", 1, 29]], "refused": false}
+{"cmd": ["show", "crimson_separator.c", "1", "310"], "tokens": 4161, "seen": [["crimson_separator.c", 1, 310]], "refused": false}
+{"cmd": ["show", "lower_foundry.h", "1", "32"], "tokens": 512, "seen": [["lower_foundry.h", 1, 32]], "refused": false}
+{"cmd": ["show", "lower_foundry.c", "1", "333"], "tokens": 4227, "seen": [["lower_foundry.c", 1, 333]], "refused": false}
+{"cmd": ["show", "north_boiler.h", "1", "32"], "tokens": 468, "seen": [["north_boiler.h", 1, 30]], "refused": false}
+{"cmd": ["show", "north_boiler.c", "1", "333"], "tokens": 4234, "seen": [["north_boiler.c", 1, 324]], "refused": false}
+{"cmd": ["show", "rapid_silo.h", "1", "32"], "tokens": 433, "seen": [["rapid_silo.h", 1, 29]], "refused": false}
+{"cmd": ["show", "rapid_silo.c", "1", "333"], "tokens": 4480, "seen": [["rapid_silo.c", 1, 328]], "refused": false}
+{"cmd": ["show", "rear_reactor.h", "1", "32"], "tokens": 498, "seen": [["rear_reactor.h", 1, 32]], "refused": false}
+{"cmd": ["show", "rear_reactor.c", "1", "333"], "tokens": 4094, "seen": [["rear_reactor.c", 1, 321]], "refused": false}
+{"cmd": ["show", "remote_chamber.h", "1", "32"], "tokens": 534, "seen": [["remote_chamber.h", 1, 32]], "refused": false}
+{"cmd": ["show", "remote_chamber.c", "1", "356"], "tokens": 4894, "seen": [["remote_chamber.c", 1, 356]], "refused": false}
