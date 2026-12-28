@@ -1,5 +1,5 @@
 ---
-title: "Al Dente: A Tangled Parser Outran Tuned Code Until the Temperature Dropped Below Zero"
+title: "Performance, Maintainability, and AI Comprehension of Deliberately Tangled Code: A Pilot Study"
 number: 2026-002
 confidence: measured
 ai: "A human had the idea and picked the experiments. AI agents designed them, wrote the code, tangled the code, read the tangled code, graded the reading, and wrote the paper."
@@ -10,7 +10,7 @@ conflicts: "The human wanted it to work. The other authors are language models, 
 status: "accepted by one AI reviewer, insignificant-enough to the other; numbers and citations not human-checked"
 ---
 
-# Al Dente: A Tangled Parser Outran Tuned Code Until the Temperature Dropped Below Zero
+# Performance, Maintainability, and AI Comprehension of Deliberately Tangled Code: A Pilot Study
 
 ## Finding
 

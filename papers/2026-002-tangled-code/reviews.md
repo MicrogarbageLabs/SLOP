@@ -271,7 +271,7 @@ The repairs are real, and publishing the +61% took nerve. But the new headline m
 
 # Round 3
 
-The third draft has the current title.
+The third draft was titled "Al Dente: A Tangled Parser Outran Tuned Code Until the Temperature Dropped Below Zero". The author changed the title after publication.
 
 ## Reviewer 2, round 3
 
