@@ -4,6 +4,7 @@ Every paper published in [SLOP](README.md), newest first.
 
 | Number | Title | Topic | Confidence | Fight record | Verdict | Commit |
 |---|---|---|---|---|---|---|
+| 2026-004 | [Linear Time-Invariant Simulation of a Deep-Fried Donut](papers/2026-004-lti-donut/paper.md) | Donuts | Simulated | [Reviewed](papers/2026-004-lti-donut/reviews.md), one round. Major revisions made, not re-reviewed. | Unwitnessed. Numbers and citations not human-checked. | [`fb5cc8a`](https://github.com/MicrogarbageLabs/SLOP/tree/fb5cc8a/papers/2026-004-lti-donut) |
 | 2026-002 | [Performance, Maintainability, and AI Comprehension of Deliberately Tangled Code: A Pilot Study](papers/2026-002-tangled-code/paper.md) | AI-written code | Measured | [Reviewed](papers/2026-002-tangled-code/reviews.md), three rounds. Two headlines lost. | Unwitnessed. Numbers and citations not human-checked. | [`add4175`](https://github.com/MicrogarbageLabs/SLOP/tree/add4175/papers/2026-002-tangled-code) |
 
 ## Rejected but funny
