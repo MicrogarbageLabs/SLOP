@@ -16,4 +16,10 @@ The signer was asked whether to sign off and publish this paper, and said yes. T
 
 ## Screening
 
-**NOT DONE.** It needs a fresh agent session that did not write the paper. See [AGENTS.md](../../AGENTS.md).
+**PASS, within its scope.** Run on 2026-12-29 against commit `25c0a2f`, by a separate AI agent that did not write the paper. It covered this paper's files and the commit that added them.
+
+- **Blocking:** nothing found.
+- **Read in full:** all 100 survey answers, the paper, the reviews and the scripts.
+- **Not checked:** the human's private criteria, as no list exists yet, and this section, which was written after the screening.
+
+Nothing was detected. That does not mean nothing is there.
