@@ -1,0 +1,854 @@
+{
+ "dose/asm/1": {
+  "n": 400,
+  "counts": {
+   "perfect": 289,
+   "wrong exit code": 1,
+   "wrong text": 20,
+   "nothing, exit 0": 15,
+   "printed, then crashed": 9,
+   "crash": 21,
+   "rejected": 45
+  },
+  "perfect_pct": 72.25,
+  "perfect_ci95": [
+   67.67,
+   76.41
+  ],
+  "refused_mutants": 11
+ },
+ "dose/asm/3": {
+  "n": 400,
+  "counts": {
+   "perfect": 169,
+   "wrong exit code": 2,
+   "wrong text": 31,
+   "nothing, exit 0": 18,
+   "printed, then crashed": 9,
+   "crash": 64,
+   "rejected": 107
+  },
+  "perfect_pct": 42.25,
+  "perfect_ci95": [
+   37.51,
+   47.14
+  ],
+  "refused_mutants": 12
+ },
+ "dose/asm/10": {
+  "n": 400,
+  "counts": {
+   "perfect": 27,
+   "wrong text": 27,
+   "nothing, exit 0": 12,
+   "printed, then crashed": 3,
+   "crash": 85,
+   "rejected": 246
+  },
+  "perfect_pct": 6.75,
+  "perfect_ci95": [
+   4.68,
+   9.64
+  ],
+  "refused_mutants": 17
+ },
+ "dose/asm/30": {
+  "n": 400,
+  "counts": {
+   "wrong text": 1,
+   "nothing, exit 0": 2,
+   "nothing, error exit": 1,
+   "crash": 22,
+   "rejected": 374
+  },
+  "perfect_pct": 0.0,
+  "perfect_ci95": [
+   0.0,
+   0.95
+  ],
+  "refused_mutants": 4
+ },
+ "dose/asm/100": {
+  "n": 400,
+  "counts": {
+   "rejected": 400
+  },
+  "perfect_pct": 0.0,
+  "perfect_ci95": [
+   0.0,
+   0.95
+  ],
+  "refused_mutants": 0
+ },
+ "dose/asm/300": {
+  "n": 400,
+  "counts": {
+   "rejected": 400
+  },
+  "perfect_pct": 0.0,
+  "perfect_ci95": [
+   0.0,
+   0.95
+  ],
+  "refused_mutants": 0
+ },
+ "dose/asm/1000": {
+  "n": 400,
+  "counts": {
+   "rejected": 400
+  },
+  "perfect_pct": 0.0,
+  "perfect_ci95": [
+   0.0,
+   0.95
+  ],
+  "refused_mutants": 0
+ },
+ "dose/asm/3000": {
+  "n": 400,
+  "counts": {
+   "rejected": 400
+  },
+  "perfect_pct": 0.0,
+  "perfect_ci95": [
+   0.0,
+   0.95
+  ],
+  "refused_mutants": 0
+ },
+ "dose/c/1": {
+  "n": 400,
+  "counts": {
+   "perfect": 393,
+   "crash": 6,
+   "hang": 1
+  },
+  "perfect_pct": 98.25,
+  "perfect_ci95": [
+   96.43,
+   99.15
+  ],
+  "refused_mutants": 0
+ },
+ "dose/c/3": {
+  "n": 400,
+  "counts": {
+   "perfect": 375,
+   "crash": 22,
+   "hang": 3
+  },
+  "perfect_pct": 93.75,
+  "perfect_ci95": [
+   90.94,
+   95.73
+  ],
+  "refused_mutants": 0
+ },
+ "dose/c/10": {
+  "n": 400,
+  "counts": {
+   "perfect": 329,
+   "printed, then crashed": 2,
+   "crash": 66,
+   "hang": 1,
+   "rejected": 2
+  },
+  "perfect_pct": 82.25,
+  "perfect_ci95": [
+   78.2,
+   85.68
+  ],
+  "refused_mutants": 1
+ },
+ "dose/c/30": {
+  "n": 400,
+  "counts": {
+   "perfect": 212,
+   "wrong text": 1,
+   "nothing, exit 0": 1,
+   "nothing, error exit": 1,
+   "printed, then crashed": 9,
+   "crash": 167,
+   "hang": 7,
+   "rejected": 2
+  },
+  "perfect_pct": 53.0,
+  "perfect_ci95": [
+   48.1,
+   57.84
+  ],
+  "refused_mutants": 2
+ },
+ "dose/c/100": {
+  "n": 400,
+  "counts": {
+   "perfect": 52,
+   "wrong text": 1,
+   "nothing, error exit": 9,
+   "printed, then crashed": 7,
+   "crash": 314,
+   "hang": 12,
+   "rejected": 5
+  },
+  "perfect_pct": 13.0,
+  "perfect_ci95": [
+   10.05,
+   16.65
+  ],
+  "refused_mutants": 13
+ },
+ "dose/c/300": {
+  "n": 400,
+  "counts": {
+   "perfect": 1,
+   "nothing, error exit": 5,
+   "printed, then crashed": 1,
+   "crash": 360,
+   "hang": 20,
+   "rejected": 13
+  },
+  "perfect_pct": 0.25,
+  "perfect_ci95": [
+   0.04,
+   1.4
+  ],
+  "refused_mutants": 1
+ },
+ "dose/c/1000": {
+  "n": 400,
+  "counts": {
+   "crash": 347,
+   "hang": 15,
+   "rejected": 38
+  },
+  "perfect_pct": 0.0,
+  "perfect_ci95": [
+   0.0,
+   0.95
+  ],
+  "refused_mutants": 0
+ },
+ "dose/c/3000": {
+  "n": 400,
+  "counts": {
+   "crash": 265,
+   "hang": 5,
+   "rejected": 130
+  },
+  "perfect_pct": 0.0,
+  "perfect_ci95": [
+   0.0,
+   0.95
+  ],
+  "refused_mutants": 0
+ },
+ "dose/c/10000": {
+  "n": 400,
+  "counts": {
+   "crash": 109,
+   "hang": 3,
+   "rejected": 288
+  },
+  "perfect_pct": 0.0,
+  "perfect_ci95": [
+   0.0,
+   0.95
+  ],
+  "refused_mutants": 0
+ },
+ "dose/c/30000": {
+  "n": 400,
+  "counts": {
+   "crash": 13,
+   "rejected": 387
+  },
+  "perfect_pct": 0.0,
+  "perfect_ci95": [
+   0.0,
+   0.95
+  ],
+  "refused_mutants": 0
+ },
+ "dose/cpp/1": {
+  "n": 400,
+  "counts": {
+   "perfect": 393,
+   "printed, then crashed": 2,
+   "crash": 5
+  },
+  "perfect_pct": 98.25,
+  "perfect_ci95": [
+   96.43,
+   99.15
+  ],
+  "refused_mutants": 0
+ },
+ "dose/cpp/3": {
+  "n": 400,
+  "counts": {
+   "perfect": 378,
+   "printed, then crashed": 2,
+   "crash": 20
+  },
+  "perfect_pct": 94.5,
+  "perfect_ci95": [
+   91.81,
+   96.34
+  ],
+  "refused_mutants": 1
+ },
+ "dose/cpp/10": {
+  "n": 400,
+  "counts": {
+   "perfect": 308,
+   "printed, then crashed": 6,
+   "crash": 83,
+   "hang": 3
+  },
+  "perfect_pct": 77.0,
+  "perfect_ci95": [
+   72.63,
+   80.86
+  ],
+  "refused_mutants": 0
+ },
+ "dose/cpp/30": {
+  "n": 400,
+  "counts": {
+   "perfect": 198,
+   "wrong text": 3,
+   "printed, then crashed": 5,
+   "crash": 193,
+   "hang": 1
+  },
+  "perfect_pct": 49.5,
+  "perfect_ci95": [
+   44.63,
+   54.38
+  ],
+  "refused_mutants": 1
+ },
+ "dose/cpp/100": {
+  "n": 400,
+  "counts": {
+   "perfect": 63,
+   "wrong text": 1,
+   "nothing, error exit": 1,
+   "printed, then crashed": 13,
+   "crash": 307,
+   "hang": 13,
+   "rejected": 2
+  },
+  "perfect_pct": 15.75,
+  "perfect_ci95": [
+   12.51,
+   19.64
+  ],
+  "refused_mutants": 3
+ },
+ "dose/cpp/300": {
+  "n": 400,
+  "counts": {
+   "perfect": 3,
+   "nothing, error exit": 6,
+   "printed, then crashed": 2,
+   "crash": 366,
+   "hang": 17,
+   "rejected": 6
+  },
+  "perfect_pct": 0.75,
+  "perfect_ci95": [
+   0.26,
+   2.18
+  ],
+  "refused_mutants": 10
+ },
+ "dose/cpp/1000": {
+  "n": 400,
+  "counts": {
+   "nothing, error exit": 3,
+   "crash": 372,
+   "hang": 15,
+   "rejected": 10
+  },
+  "perfect_pct": 0.0,
+  "perfect_ci95": [
+   0.0,
+   0.95
+  ],
+  "refused_mutants": 6
+ },
+ "dose/cpp/3000": {
+  "n": 400,
+  "counts": {
+   "crash": 341,
+   "hang": 8,
+   "rejected": 51
+  },
+  "perfect_pct": 0.0,
+  "perfect_ci95": [
+   0.0,
+   0.95
+  ],
+  "refused_mutants": 0
+ },
+ "dose/cpp/10000": {
+  "n": 400,
+  "counts": {
+   "crash": 257,
+   "hang": 8,
+   "rejected": 135
+  },
+  "perfect_pct": 0.0,
+  "perfect_ci95": [
+   0.0,
+   0.95
+  ],
+  "refused_mutants": 0
+ },
+ "dose/cpp/30000": {
+  "n": 400,
+  "counts": {
+   "crash": 123,
+   "rejected": 277
+  },
+  "perfect_pct": 0.0,
+  "perfect_ci95": [
+   0.0,
+   0.95
+  ],
+  "refused_mutants": 0
+ },
+ "dose/rust/1": {
+  "n": 400,
+  "counts": {
+   "perfect": 393,
+   "printed, then crashed": 1,
+   "crash": 6
+  },
+  "perfect_pct": 98.25,
+  "perfect_ci95": [
+   96.43,
+   99.15
+  ],
+  "refused_mutants": 0
+ },
+ "dose/rust/3": {
+  "n": 400,
+  "counts": {
+   "perfect": 377,
+   "nothing, error exit": 1,
+   "printed, then crashed": 2,
+   "crash": 20
+  },
+  "perfect_pct": 94.25,
+  "perfect_ci95": [
+   91.52,
+   96.14
+  ],
+  "refused_mutants": 1
+ },
+ "dose/rust/10": {
+  "n": 400,
+  "counts": {
+   "perfect": 333,
+   "printed, then crashed": 7,
+   "crash": 59,
+   "hang": 1
+  },
+  "perfect_pct": 83.25,
+  "perfect_ci95": [
+   79.28,
+   86.59
+  ],
+  "refused_mutants": 1
+ },
+ "dose/rust/30": {
+  "n": 400,
+  "counts": {
+   "perfect": 220,
+   "nothing, error exit": 3,
+   "printed, then crashed": 10,
+   "crash": 158,
+   "hang": 7,
+   "rejected": 2
+  },
+  "perfect_pct": 55.0,
+  "perfect_ci95": [
+   50.1,
+   59.8
+  ],
+  "refused_mutants": 4
+ },
+ "dose/rust/100": {
+  "n": 400,
+  "counts": {
+   "perfect": 49,
+   "wrong exit code": 1,
+   "wrong text": 1,
+   "nothing, error exit": 2,
+   "printed, then crashed": 16,
+   "crash": 321,
+   "hang": 6,
+   "rejected": 4
+  },
+  "perfect_pct": 12.25,
+  "perfect_ci95": [
+   9.39,
+   15.83
+  ],
+  "refused_mutants": 5
+ },
+ "dose/rust/300": {
+  "n": 400,
+  "counts": {
+   "perfect": 1,
+   "nothing, error exit": 3,
+   "printed, then crashed": 1,
+   "crash": 366,
+   "hang": 14,
+   "rejected": 15
+  },
+  "perfect_pct": 0.25,
+  "perfect_ci95": [
+   0.04,
+   1.4
+  ],
+  "refused_mutants": 5
+ },
+ "dose/rust/1000": {
+  "n": 400,
+  "counts": {
+   "crash": 354,
+   "hang": 8,
+   "rejected": 38
+  },
+  "perfect_pct": 0.0,
+  "perfect_ci95": [
+   0.0,
+   0.95
+  ],
+  "refused_mutants": 1
+ },
+ "dose/rust/3000": {
+  "n": 400,
+  "counts": {
+   "crash": 275,
+   "hang": 7,
+   "rejected": 118
+  },
+  "perfect_pct": 0.0,
+  "perfect_ci95": [
+   0.0,
+   0.95
+  ],
+  "refused_mutants": 0
+ },
+ "dose/rust/10000": {
+  "n": 400,
+  "counts": {
+   "crash": 129,
+   "hang": 1,
+   "rejected": 270
+  },
+  "perfect_pct": 0.0,
+  "perfect_ci95": [
+   0.0,
+   0.95
+  ],
+  "refused_mutants": 0
+ },
+ "dose/rust/30000": {
+  "n": 400,
+  "counts": {
+   "crash": 21,
+   "rejected": 379
+  },
+  "perfect_pct": 0.0,
+  "perfect_ci95": [
+   0.0,
+   0.95
+  ],
+  "refused_mutants": 0
+ },
+ "every/asm": {
+  "n": 3584,
+  "counts": {
+   "perfect": 2729,
+   "wrong exit code": 11,
+   "wrong text": 156,
+   "nothing, exit 0": 100,
+   "printed, then crashed": 60,
+   "crash": 195,
+   "rejected": 333
+  },
+  "perfect_pct": 76.14,
+  "perfect_ci95": null,
+  "refused_mutants": 67
+ },
+ "executed/asm": {
+  "n": 264,
+  "counts": {
+   "perfect": 5,
+   "wrong exit code": 11,
+   "wrong text": 44,
+   "nothing, exit 0": 100,
+   "printed, then crashed": 60,
+   "crash": 44
+  },
+  "perfect_pct": 1.89,
+  "perfect_ci95": [
+   0.81,
+   4.36
+  ],
+  "refused_mutants": 67
+ },
+ "executed/c": {
+  "n": 10000,
+  "counts": {
+   "perfect": 4432,
+   "wrong exit code": 5,
+   "wrong text": 40,
+   "nothing, exit 0": 31,
+   "nothing, error exit": 43,
+   "printed, then crashed": 337,
+   "crash": 4863,
+   "hang": 249
+  },
+  "perfect_pct": 44.32,
+  "perfect_ci95": [
+   43.35,
+   45.3
+  ],
+  "refused_mutants": 70
+ },
+ "executed/cpp": {
+  "n": 10000,
+  "counts": {
+   "perfect": 4320,
+   "wrong exit code": 1,
+   "wrong text": 53,
+   "nothing, exit 0": 22,
+   "nothing, error exit": 26,
+   "printed, then crashed": 574,
+   "crash": 4800,
+   "hang": 204
+  },
+  "perfect_pct": 43.2,
+  "perfect_ci95": [
+   42.23,
+   44.17
+  ],
+  "refused_mutants": 51
+ },
+ "executed/rust": {
+  "n": 10000,
+  "counts": {
+   "perfect": 4547,
+   "wrong exit code": 4,
+   "wrong text": 1,
+   "nothing, exit 0": 14,
+   "nothing, error exit": 51,
+   "printed, then crashed": 765,
+   "crash": 4410,
+   "hang": 208
+  },
+  "perfect_pct": 45.47,
+  "perfect_ci95": [
+   44.5,
+   46.45
+  ],
+  "refused_mutants": 69
+ },
+ "single/c": {
+  "n": 10000,
+  "counts": {
+   "perfect": 9778,
+   "wrong exit code": 1,
+   "wrong text": 1,
+   "nothing, exit 0": 1,
+   "nothing, error exit": 1,
+   "printed, then crashed": 5,
+   "crash": 210,
+   "hang": 3
+  },
+  "perfect_pct": 97.78,
+  "perfect_ci95": [
+   97.47,
+   98.05
+  ],
+  "refused_mutants": 3
+ },
+ "single/cpp": {
+  "n": 10000,
+  "counts": {
+   "perfect": 9781,
+   "nothing, exit 0": 1,
+   "printed, then crashed": 17,
+   "crash": 193,
+   "hang": 8
+  },
+  "perfect_pct": 97.81,
+  "perfect_ci95": [
+   97.5,
+   98.08
+  ],
+  "refused_mutants": 0
+ },
+ "single/rust": {
+  "n": 10000,
+  "counts": {
+   "perfect": 9810,
+   "nothing, error exit": 3,
+   "printed, then crashed": 13,
+   "crash": 168,
+   "hang": 4,
+   "rejected": 2
+  },
+  "perfect_pct": 98.1,
+  "perfect_ci95": [
+   97.81,
+   98.35
+  ],
+  "refused_mutants": 1
+ },
+ "location_of_breaking_flips": {
+  "asm": {
+   "headers": {
+    "broke": 484,
+    "flips": 960
+   },
+   "code that ran": {
+    "broke": 259,
+    "flips": 264
+   },
+   "code segment, never ran": {
+    "broke": 0,
+    "flips": 0
+   },
+   "everything else": {
+    "broke": 112,
+    "flips": 2360
+   }
+  },
+  "c": {
+   "headers": {
+    "broke": 3,
+    "flips": 10
+   },
+   "code that ran": {
+    "broke": 141,
+    "flips": 255
+   },
+   "code segment, never ran": {
+    "broke": 0,
+    "flips": 7118
+   },
+   "everything else": {
+    "broke": 78,
+    "flips": 2617
+   }
+  },
+  "rust": {
+   "headers": {
+    "broke": 2,
+    "flips": 10
+   },
+   "code that ran": {
+    "broke": 117,
+    "flips": 210
+   },
+   "code segment, never ran": {
+    "broke": 0,
+    "flips": 7207
+   },
+   "everything else": {
+    "broke": 71,
+    "flips": 2573
+   }
+  },
+  "cpp": {
+   "headers": {
+    "broke": 2,
+    "flips": 4
+   },
+   "code that ran": {
+    "broke": 111,
+    "flips": 187
+   },
+   "code segment, never ran": {
+    "broke": 0,
+    "flips": 7757
+   },
+   "everything else": {
+    "broke": 106,
+    "flips": 2052
+   }
+  }
+ },
+ "refused_calls_by_program": {
+  "asm": {
+   "(no such call)": 124,
+   "read": 10,
+   "pread64": 5,
+   "dup2": 4,
+   "getpeername": 4,
+   "getsid": 4,
+   "mmap": 3,
+   "rt_sigqueueinfo": 3,
+   "wait4": 3,
+   "close": 2,
+   "semop": 2,
+   "openat": 2,
+   "kill": 2,
+   "clone": 2,
+   "sendto": 2,
+   "madvise": 2,
+   "setxattr": 2,
+   "renameat2": 2
+  },
+  "c": {
+   "(no such call)": 37,
+   "mmap": 23,
+   "lseek": 12,
+   "fcntl": 5,
+   "madvise": 3,
+   "ioctl": 2,
+   "read": 2,
+   "fchmodat": 1,
+   "open": 1,
+   "clock_nanosleep": 1,
+   "stat": 1,
+   "get_mempolicy": 1,
+   "msgget": 1
+  },
+  "cpp": {
+   "(no such call)": 25,
+   "mmap": 21,
+   "lseek": 8,
+   "read": 6,
+   "openat": 4,
+   "fcntl": 3,
+   "inotify_init1": 1,
+   "sendto": 1,
+   "madvise": 1,
+   "dup": 1,
+   "tgkill": 1
+  },
+  "rust": {
+   "(no such call)": 42,
+   "mmap": 21,
+   "read": 5,
+   "fcntl": 5,
+   "madvise": 4,
+   "openat": 2,
+   "stat": 2,
+   "lseek": 1,
+   "fchmodat": 1,
+   "close": 1,
+   "epoll_pwait": 1,
+   "get_mempolicy": 1,
+   "clock_adjtime": 1
+  }
+ }
+}
