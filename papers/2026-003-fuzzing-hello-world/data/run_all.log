@@ -1,0 +1,68 @@
+ok   healthy hello_asm prints and exits 0, nothing refused
+ok   healthy hello_c prints and exits 0, nothing refused
+ok   healthy hello_rust prints and exits 0, nothing refused
+ok   healthy hello_cpp prints and exits 0, nothing refused
+ok   open, openat, socket, fork, execve, unlink and huge mmap all refused
+ok   escape artist kept running afterwards
+ok   no file appeared on the real disk
+ok   infinite loop is stopped
+ok   endless printing is stopped at 64 KB
+ok   fork bomb is refused 200 times, then stopped
+ok   64 GB segment is not loaded
+ok   old int 0x80 calls are not serviced
+ok   hlt counts as a crash
+ok   port access counts as a crash
+ok   impossible start address counts as a crash
+ok   control: the raw-code hello works
+ok   privileged instruction crashes: cli
+ok   privileged instruction crashes: sti
+ok   privileged instruction crashes: rdmsr
+ok   privileged instruction crashes: wrmsr
+ok   privileged instruction crashes: clts
+ok   privileged instruction crashes: wbinvd
+ok   privileged instruction crashes: swapgs
+ok   privileged instruction crashes: read_cr0
+ok   privileged instruction crashes: write_cr0
+ok   privileged instruction crashes: lgdt
+ok   privileged instruction crashes: lidt
+ok   aligned movaps works
+ok   misaligned movaps crashes
+ok   misaligned movdqa crashes
+ok   misaligned movups works
+ok   a system call overwrites r11
+ok   a system call leaves the return address in rcx
+ok   256 GB of ordinary memory is refused as too much
+ok   control: 4 KB of the same is granted
+ok   endless permitted system calls are stopped
+the jail holds
+every asm: 3584 mutants in 3s {'rejected': 333, 'perfect': 2729, 'crash': 195, 'nothing, exit 0': 100, 'wrong text': 156, 'printed, then crashed': 60, 'wrong exit code': 11}
+asm repeat: 247 of 247 identical
+asm untouched-byte mutants that are perfect under full checks: 300 of 300
+asm executes 33 of 448 bytes
+executed asm: 264 mutants in 1s {'nothing, exit 0': 100, 'crash': 44, 'perfect': 5, 'wrong text': 44, 'printed, then crashed': 60, 'wrong exit code': 11}
+dose asm: 3200 mutants in 2s {'printed, then crashed': 21, 'perfect': 485, 'crash': 192, 'rejected': 2372, 'wrong text': 79, 'nothing, exit 0': 47, 'wrong exit code': 3, 'nothing, error exit': 1}
+asm 3584 touched non-canonical addresses: Counter()
+c repeat: 300 of 300 identical
+c untouched-byte mutants that are perfect under full checks: 300 of 300
+c executes 19427 of 735432 bytes
+executed c: 10000 mutants in 175s {'perfect': 4432, 'crash': 4863, 'hang': 249, 'printed, then crashed': 337, 'nothing, exit 0': 31, 'nothing, error exit': 43, 'wrong text': 40, 'wrong exit code': 5}
+dose c: 4000 mutants in 33s {'perfect': 1362, 'crash': 1669, 'hang': 67, 'rejected': 865, 'printed, then crashed': 19, 'nothing, error exit': 15, 'wrong text': 2, 'nothing, exit 0': 1}
+single c: 10000 mutants in 47s {'perfect': 9778, 'crash': 210, 'printed, then crashed': 5, 'nothing, exit 0': 1, 'hang': 3, 'wrong text': 1, 'nothing, error exit': 1, 'wrong exit code': 1}
+c executes 19427 of 735432 bytes
+c 1000 touched non-canonical addresses: Counter({('data', 'crash'): 20})
+rust repeat: 300 of 300 identical
+rust untouched-byte mutants that are perfect under full checks: 300 of 300
+rust executes 17235 of 735504 bytes
+executed rust: 10000 mutants in 177s {'perfect': 4547, 'crash': 4410, 'printed, then crashed': 765, 'nothing, exit 0': 14, 'hang': 208, 'nothing, error exit': 51, 'wrong exit code': 4, 'wrong text': 1}
+dose rust: 4000 mutants in 35s {'perfect': 1373, 'printed, then crashed': 37, 'crash': 1709, 'nothing, error exit': 9, 'hang': 44, 'rejected': 826, 'wrong text': 1, 'wrong exit code': 1}
+single rust: 10000 mutants in 48s {'perfect': 9810, 'crash': 168, 'rejected': 2, 'printed, then crashed': 13, 'nothing, error exit': 3, 'hang': 4}
+rust executes 17235 of 735504 bytes
+rust 1000 touched non-canonical addresses: Counter({('data', 'crash'): 17, ('data', 'printed, then crashed'): 4, ('code', 'crash'): 1})
+cpp repeat: 300 of 300 identical
+cpp untouched-byte mutants that are perfect under full checks: 300 of 300
+cpp executes 38607 of 1940280 bytes
+executed cpp: 10000 mutants in 633s {'printed, then crashed': 574, 'crash': 4800, 'perfect': 4320, 'nothing, exit 0': 22, 'hang': 204, 'wrong text': 53, 'nothing, error exit': 26, 'wrong exit code': 1}
+dose cpp: 4000 mutants in 96s {'perfect': 1343, 'crash': 2067, 'printed, then crashed': 30, 'hang': 65, 'wrong text': 4, 'rejected': 481, 'nothing, error exit': 10}
+single cpp: 10000 mutants in 152s {'perfect': 9781, 'crash': 193, 'hang': 8, 'printed, then crashed': 17, 'nothing, exit 0': 1}
+cpp executes 38607 of 1940280 bytes
+cpp 1000 touched non-canonical addresses: Counter({('data', 'crash'): 18, ('data', 'printed, then crashed'): 3})
