@@ -4,6 +4,7 @@ Every paper published in [SLOP](README.md), newest first.
 
 | Number | Title | Topic | Confidence | Fight record | Verdict | Commit |
 |---|---|---|---|---|---|---|
+| 2026-003 | [Goodbye, World: Flipping Bits in Hello World for No Good Reason](papers/2026-003-fuzzing-hello-world/paper.md) | Fuzzing | Simulated | [Reviewed](papers/2026-003-fuzzing-hello-world/reviews.md), two rounds. One conclusion reversed, one jail reinforced. | Unwitnessed. Numbers and citations not human-checked. | [`17e9f6f`](https://github.com/MicrogarbageLabs/SLOP/tree/17e9f6f/papers/2026-003-fuzzing-hello-world) |
 | 2026-002 | [Performance, Maintainability, and AI Comprehension of Deliberately Tangled Code: A Pilot Study](papers/2026-002-tangled-code/paper.md) | AI-written code | Measured | [Reviewed](papers/2026-002-tangled-code/reviews.md), three rounds. Two headlines lost. | Unwitnessed. Numbers and citations not human-checked. | [`add4175`](https://github.com/MicrogarbageLabs/SLOP/tree/add4175/papers/2026-002-tangled-code) |
 
 ## Rejected but funny
