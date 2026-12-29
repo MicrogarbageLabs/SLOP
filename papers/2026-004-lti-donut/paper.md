@@ -50,7 +50,7 @@ Checks:
 
 The z-transform describes systems that run in steps. Multiplying by $z^{-1}$ means "one step ago". A cook adjusts the oil at intervals and leaves it alone in between. In control theory this is a zero-order hold. A pole that settles at rate $\lambda$ converts exactly, for steps of length $T$:
 
-$$\frac{\lambda}{s+\lambda} \;\longrightarrow\; \frac{(1-p)\,z^{-1}}{1-p\,z^{-1}}, \qquad p = e^{-\lambda T}$$
+$$\frac{\lambda}{s+\lambda}  \longrightarrow  \frac{(1-p) z^{-1}}{1-p z^{-1}}, \qquad p = e^{-\lambda T}$$
 
 The full donut has 768 poles, which is more than anyone needs.
 
@@ -58,7 +58,7 @@ The full donut has 768 poles, which is more than anyone needs.
 
 **Second attempt: two poles and a delay.** Delay is the one thing the z-transform does for free. With samples every $T = 10$ s, five samples of delay gave the best fit:
 
-$$H(z) = z^{-5}\,\frac{0.004164\,z^{-1} + 0.003831\,z^{-2}}{1 - 1.770557\,z^{-1} + 0.778553\,z^{-2}}$$
+$$H(z) = z^{-5} \frac{0.004164 z^{-1} + 0.003831 z^{-2}}{1 - 1.770557 z^{-1} + 0.778553 z^{-2}}$$
 
 The poles are at 0.957 and 0.813, and anything below 1 settles down instead of blowing up. As code, with $u$ the oil temperature and $y$ the centre temperature, both measured above the starting 30 °C:
 
@@ -105,7 +105,7 @@ Turning a donut over changes the system halfway through, which time-invariance d
 
 Any pair of inputs can be split into an average and a difference:
 
-$$u_{\text{bottom}},\; u_{\text{top}} \;=\; \frac{u_{\text{bottom}}+u_{\text{top}}}{2} \;\pm\; \frac{u_{\text{bottom}}-u_{\text{top}}}{2}$$
+$$u_{\text{bottom}},  u_{\text{top}}  =  \frac{u_{\text{bottom}}+u_{\text{top}}}{2}  \pm  \frac{u_{\text{bottom}}-u_{\text{top}}}{2}$$
 
 A flip leaves the average alone and reverses the difference. The top and bottom halves of the donut are mirror images, so at the centre the effects of the difference cancel exactly. **The centre of an LTI donut cannot detect a flip**, at any time, for any number of flips. In 100 random intervals of 1 to 8 s, with the side chosen by coin toss, the centre never differed from an unflipped donut by more than 10⁻¹² °C, which is rounding error.
 
